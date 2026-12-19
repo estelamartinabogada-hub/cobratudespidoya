@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad · Defensa Laboral</title>
+<title>Política de privacidad · Cobra tu despido ya</title>
 <meta name="robots" content="noindex, follow">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -34,7 +37,11 @@ a{color:var(--primary)}
 header{position:sticky; top:0; z-index:10; background:color-mix(in srgb,var(--paper) 90%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
 header .wrap{display:flex; align-items:center; gap:16px; padding-block:12px; max-width:1100px}
 .brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); margin-right:auto; font-family:var(--display); font-weight:800; letter-spacing:-.02em}
-.brand svg{width:32px; height:32px; flex:none}
+.brand .logo{height:50px; width:auto; display:block}
+.brand .logo-dark, .brand .logo-icon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo-light{display:none} :root:not([data-theme="light"]) .brand .logo-dark{display:block}}
+:root[data-theme="dark"] .brand .logo-light{display:none} :root[data-theme="dark"] .brand .logo-dark{display:block}
+@media(max-width:600px){.brand .logo{display:none!important} .brand .logo-icon{display:block; width:36px; height:36px}}
 .langsw{display:flex; border:1.5px solid var(--line-strong); border-radius:6px; overflow:hidden; flex:none}
 .langsw button{font-family:var(--mono); font-size:.72rem; font-weight:600; letter-spacing:.08em; padding:7px 10px; border:0; background:transparent; color:var(--ink-2); cursor:pointer}
 .langsw button[aria-pressed="true"]{background:var(--primary); color:var(--on-primary)}
@@ -60,12 +67,9 @@ footer a:hover{color:var(--primary)}
 
 <header><div class="wrap">
   <a class="brand" href="index.html">
-    <svg viewBox="0 0 40 40" aria-hidden="true">
-      <rect width="40" height="40" rx="7" fill="var(--primary)"/>
-      <path d="M20 8.5 L30 12.5 V21 c0 6.2-4.2 9.4-10 10.9C14.2 30.4 10 27.2 10 21 v-8.5z" fill="none" stroke="var(--on-primary)" stroke-width="2.1" stroke-linejoin="round"/>
-      <path d="M15.4 20.2 L18.8 23.6 L25.2 16.6" fill="none" stroke="var(--on-primary)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    Defensa Laboral
+    <img class="logo logo-light" src="img/logo-cobratudespidoya.svg" width="264" height="50" alt="Cobra tu despido ya · Solo cobramos si tú cobras">
+    <img class="logo logo-dark" src="img/logo-cobratudespidoya-blanco.svg" width="264" height="50" alt="Cobra tu despido ya · Solo cobramos si tú cobras">
+    <img class="logo-icon" src="img/icono-cobratudespidoya.svg" width="36" height="36" alt="Cobra tu despido ya">
   </a>
   <div class="langsw" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" aria-pressed="true">ES</button>
@@ -77,17 +81,17 @@ footer a:hover{color:var(--primary)}
 <main class="wrap">
 
 <!-- ══ CASTELLANO ══ -->
-<article class="lb on" lang="es" data-title="Política de privacidad · Defensa Laboral">
+<article class="lb on" lang="es" data-title="Política de privacidad · Cobra tu despido ya">
   <a class="back" href="index.html">← Volver a la web</a>
   <h1>Política de privacidad</h1>
-  <p class="upd">Última actualización: septiembre de 2026</p>
+  <p class="upd">Última actualización: diciembre de 2026</p>
 
   <h2>1. Responsable del tratamiento</h2>
   <div class="data">
-    <p><strong>Responsable:</strong> Estela Martín Urbano («Defensa Laboral»)</p>
+    <p><strong>Responsable:</strong> Estela Martín Urbano («Cobra tu despido ya»)</p>
     <p><strong>NIF:</strong> 39723873K</p>
     <p><strong>Domicilio:</strong> C/ Roger de Llúria 118, 4-1, 08037 Barcelona</p>
-    <p><strong>Correo electrónico:</strong> <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a></p>
+    <p><strong>Correo electrónico:</strong> <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
     <p><strong>Teléfono:</strong> 649 29 79 29</p>
   </div>
 
@@ -106,11 +110,11 @@ footer a:hover{color:var(--primary)}
 
   <h2>4. Base legal</h2>
   <ul>
-    <li><strong>Tu consentimiento</strong>, al enviarnos voluntariamente el correo (art. 6.1.a RGPD).</li>
+    <li><strong>Tu consentimiento</strong>, al escribirnos voluntariamente por correo o por WhatsApp (art. 6.1.a RGPD).</li>
     <li>La aplicación de <strong>medidas precontractuales</strong> a petición tuya y, en su caso, la <strong>ejecución del encargo</strong> (art. 6.1.b RGPD).</li>
     <li>El cumplimiento de <strong>obligaciones legales</strong>, como las fiscales o las de prevención del blanqueo de capitales (art. 6.1.c RGPD).</li>
     <li>Para las categorías especiales de datos: tu <strong>consentimiento explícito</strong> y la <strong>formulación, ejercicio o defensa de reclamaciones</strong> (art. 9.2.a y 9.2.f RGPD).</li>
-    <li>El <strong>interés legítimo</strong> en conocer, de forma agregada y anónima, cuántas personas visitan la web (art. 6.1.f RGPD).</li>
+    <li>Tu <strong>consentimiento</strong> para las cookies de análisis de Google Analytics, que puedes retirar en cualquier momento (art. 6.1.a RGPD y art. 22.2 LSSICE).</li>
   </ul>
 
   <h2>5. Cuánto tiempo los conservamos</h2>
@@ -122,12 +126,13 @@ footer a:hover{color:var(--primary)}
   <ul>
     <li><strong>Correo electrónico:</strong> Google (Gmail). Puede implicar transferencias internacionales a Estados Unidos, amparadas en el Marco de Privacidad de Datos UE-EE. UU. y en cláusulas contractuales tipo.</li>
     <li><strong>Alojamiento web y tipografías:</strong> el proveedor que aloja la web y Google Fonts reciben, por motivos técnicos, la dirección IP de tu dispositivo al cargar la página.</li>
-    <li><strong>Estadísticas de visitas:</strong> GoatCounter. Cuenta las visitas de forma agregada: página vista, web de procedencia, tipo de navegador, tamaño de pantalla y país aproximado. No usa cookies, no guarda nada en tu dispositivo ni almacena tu dirección IP.</li>
+    <li><strong>WhatsApp:</strong> si nos escribes por WhatsApp, el servicio lo presta WhatsApp Ireland Limited (grupo Meta), que trata los mensajes según sus propias condiciones. Puede implicar transferencias internacionales a Estados Unidos, amparadas en el Marco de Privacidad de Datos UE-EE. UU.</li>
+    <li><strong>Estadísticas de visitas:</strong> Google Analytics (Google Ireland Limited), solo si aceptas las cookies de análisis. Recibe datos de navegación: páginas vistas, web de procedencia, dispositivo, ubicación aproximada e identificadores de cookies. Puede implicar transferencias internacionales a Estados Unidos, amparadas en el Marco de Privacidad de Datos UE-EE. UU. Más detalles en la <a href="politica-cookies.html">Política de cookies</a>.</li>
   </ul>
 
   <h2>7. Tus derechos</h2>
-  <p>Puedes ejercer tus derechos de <strong>acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad</strong>, así como retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a> e indicando qué derecho quieres ejercer. Podemos pedirte que acredites tu identidad.</p>
-  <p>Si consideras que no hemos tratado bien tus datos, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+  <p>Puedes ejercer tus derechos de <strong>acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad</strong>, así como retirar tu consentimiento en cualquier momento, escribiendo a <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a> e indicando qué derecho quieres ejercer. Podemos pedirte que acredites tu identidad.</p>
+  <p>También tienes derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
 
   <h2>8. Seguridad</h2>
   <p>Aplicamos medidas técnicas y organizativas adecuadas para proteger tus datos frente a pérdidas, accesos no autorizados o usos indebidos, de acuerdo con el deber de secreto profesional.</p>
@@ -140,17 +145,17 @@ footer a:hover{color:var(--primary)}
 </article>
 
 <!-- ══ CATALÀ ══ -->
-<article class="lb" lang="ca" data-title="Política de privacitat · Defensa Laboral">
+<article class="lb" lang="ca" data-title="Política de privacitat · Cobra tu despido ya">
   <a class="back" href="index.html">← Tornar al web</a>
   <h1>Política de privacitat</h1>
-  <p class="upd">Darrera actualització: setembre de 2026</p>
+  <p class="upd">Darrera actualització: desembre de 2026</p>
 
   <h2>1. Responsable del tractament</h2>
   <div class="data">
-    <p><strong>Responsable:</strong> Estela Martín Urbano («Defensa Laboral»)</p>
+    <p><strong>Responsable:</strong> Estela Martín Urbano («Cobra tu despido ya»)</p>
     <p><strong>NIF:</strong> 39723873K</p>
     <p><strong>Domicili:</strong> C/ Roger de Llúria 118, 4-1, 08037 Barcelona</p>
-    <p><strong>Correu electrònic:</strong> <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a></p>
+    <p><strong>Correu electrònic:</strong> <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
     <p><strong>Telèfon:</strong> 649 29 79 29</p>
   </div>
 
@@ -169,11 +174,11 @@ footer a:hover{color:var(--primary)}
 
   <h2>4. Base legal</h2>
   <ul>
-    <li><strong>El teu consentiment</strong>, en enviar-nos voluntàriament el correu (art. 6.1.a RGPD).</li>
+    <li><strong>El teu consentiment</strong>, en escriure'ns voluntàriament per correu o per WhatsApp (art. 6.1.a RGPD).</li>
     <li>L'aplicació de <strong>mesures precontractuals</strong> a petició teva i, si escau, l'<strong>execució de l'encàrrec</strong> (art. 6.1.b RGPD).</li>
     <li>El compliment d'<strong>obligacions legals</strong>, com les fiscals o les de prevenció del blanqueig de capitals (art. 6.1.c RGPD).</li>
     <li>Per a les categories especials de dades: el teu <strong>consentiment explícit</strong> i la <strong>formulació, l'exercici o la defensa de reclamacions</strong> (art. 9.2.a i 9.2.f RGPD).</li>
-    <li>L'<strong>interès legítim</strong> a conèixer, de manera agregada i anònima, quantes persones visiten el web (art. 6.1.f RGPD).</li>
+    <li>El teu <strong>consentiment</strong> per a les galetes d'anàlisi de Google Analytics, que pots retirar en qualsevol moment (art. 6.1.a RGPD i art. 22.2 LSSICE).</li>
   </ul>
 
   <h2>5. Quant de temps les conservem</h2>
@@ -185,12 +190,13 @@ footer a:hover{color:var(--primary)}
   <ul>
     <li><strong>Correu electrònic:</strong> Google (Gmail). Pot implicar transferències internacionals als Estats Units, emparades en el Marc de Privacitat de Dades UE-EUA i en clàusules contractuals tipus.</li>
     <li><strong>Allotjament web i tipografies:</strong> el proveïdor que allotja el web i Google Fonts reben, per motius tècnics, l'adreça IP del teu dispositiu en carregar la pàgina.</li>
-    <li><strong>Estadístiques de visites:</strong> GoatCounter. Compta les visites de manera agregada: pàgina vista, web de procedència, tipus de navegador, mida de pantalla i país aproximat. No fa servir galetes, no desa res al teu dispositiu ni emmagatzema la teva adreça IP.</li>
+    <li><strong>WhatsApp:</strong> si ens escrius per WhatsApp, el servei el presta WhatsApp Ireland Limited (grup Meta), que tracta els missatges segons les seves pròpies condicions. Pot implicar transferències internacionals als Estats Units, emparades en el Marc de Privacitat de Dades UE-EUA.</li>
+    <li><strong>Estadístiques de visites:</strong> Google Analytics (Google Ireland Limited), només si acceptes les galetes d'anàlisi. Rep dades de navegació: pàgines vistes, web de procedència, dispositiu, ubicació aproximada i identificadors de galetes. Pot implicar transferències internacionals als Estats Units, emparades en el Marc de Privacitat de Dades UE-EUA. Més detalls a la <a href="politica-cookies.html">Política de galetes</a>.</li>
   </ul>
 
   <h2>7. Els teus drets</h2>
-  <p>Pots exercir els teus drets d'<strong>accés, rectificació, supressió, oposició, limitació del tractament i portabilitat</strong>, així com retirar el teu consentiment en qualsevol moment, escrivint a <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a> i indicant quin dret vols exercir. Et podem demanar que acreditis la teva identitat.</p>
-  <p>Si consideres que no hem tractat bé les teves dades, pots presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+  <p>Pots exercir els teus drets d'<strong>accés, rectificació, supressió, oposició, limitació del tractament i portabilitat</strong>, així com retirar el teu consentiment en qualsevol moment, escrivint a <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a> i indicant quin dret vols exercir. Et podem demanar que acreditis la teva identitat.</p>
+  <p>També tens dret a presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
 
   <h2>8. Seguretat</h2>
   <p>Apliquem mesures tècniques i organitzatives adequades per protegir les teves dades de pèrdues, accessos no autoritzats o usos indeguts, d'acord amb el deure de secret professional.</p>
@@ -203,17 +209,17 @@ footer a:hover{color:var(--primary)}
 </article>
 
 <!-- ══ ENGLISH ══ -->
-<article class="lb" lang="en" data-title="Privacy policy · Defensa Laboral">
+<article class="lb" lang="en" data-title="Privacy policy · Cobra tu despido ya">
   <a class="back" href="index.html">← Back to the website</a>
   <h1>Privacy policy</h1>
-  <p class="upd">Last updated: September 2026</p>
+  <p class="upd">Last updated: December 2026</p>
 
   <h2>1. Data controller</h2>
   <div class="data">
-    <p><strong>Controller:</strong> Estela Martín Urbano (“Defensa Laboral”)</p>
+    <p><strong>Controller:</strong> Estela Martín Urbano (“Cobra tu despido ya”)</p>
     <p><strong>Tax ID (NIF):</strong> 39723873K</p>
     <p><strong>Address:</strong> C/ Roger de Llúria 118, 4-1, 08037 Barcelona, Spain</p>
-    <p><strong>Email:</strong> <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a></p>
+    <p><strong>Email:</strong> <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
     <p><strong>Phone:</strong> +34 649 29 79 29</p>
   </div>
 
@@ -232,11 +238,11 @@ footer a:hover{color:var(--primary)}
 
   <h2>4. Legal basis</h2>
   <ul>
-    <li><strong>Your consent</strong>, when you voluntarily send us the email (art. 6.1.a GDPR).</li>
+    <li><strong>Your consent</strong>, when you voluntarily write to us by email or WhatsApp (art. 6.1.a GDPR).</li>
     <li>Taking <strong>pre-contractual steps</strong> at your request and, where applicable, <strong>performing the engagement</strong> (art. 6.1.b GDPR).</li>
     <li>Compliance with <strong>legal obligations</strong>, such as tax or anti-money-laundering rules (art. 6.1.c GDPR).</li>
     <li>For special categories of data: your <strong>explicit consent</strong> and the <strong>establishment, exercise or defence of legal claims</strong> (art. 9.2.a and 9.2.f GDPR).</li>
-    <li>Our <strong>legitimate interest</strong> in knowing, in aggregate and anonymous form, how many people visit the website (art. 6.1.f GDPR).</li>
+    <li>Your <strong>consent</strong> to Google Analytics cookies, which you can withdraw at any time (art. 6.1.a GDPR and art. 22.2 LSSICE).</li>
   </ul>
 
   <h2>5. How long we keep it</h2>
@@ -248,12 +254,13 @@ footer a:hover{color:var(--primary)}
   <ul>
     <li><strong>Email:</strong> Google (Gmail). This may involve international transfers to the United States, covered by the EU-US Data Privacy Framework and standard contractual clauses.</li>
     <li><strong>Web hosting and fonts:</strong> the website hosting provider and Google Fonts receive your device's IP address for technical reasons when the page loads.</li>
-    <li><strong>Visit statistics:</strong> GoatCounter. It counts visits in aggregate form: page viewed, referring site, browser type, screen size and approximate country. It does not use cookies, does not store anything on your device and does not store your IP address.</li>
+    <li><strong>WhatsApp:</strong> if you write to us on WhatsApp, the service is provided by WhatsApp Ireland Limited (Meta group), which processes messages under its own terms. This may involve international transfers to the United States, covered by the EU-US Data Privacy Framework.</li>
+    <li><strong>Visit statistics:</strong> Google Analytics (Google Ireland Limited), only if you accept analytics cookies. It receives browsing data: pages viewed, referring site, device, approximate location and cookie identifiers. This may involve international transfers to the United States, covered by the EU-US Data Privacy Framework. More details in the <a href="politica-cookies.html">Cookie policy</a>.</li>
   </ul>
 
   <h2>7. Your rights</h2>
-  <p>You can exercise your rights of <strong>access, rectification, erasure, objection, restriction of processing and portability</strong>, and withdraw your consent at any time, by writing to <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a> and stating which right you wish to exercise. We may ask you to prove your identity.</p>
-  <p>If you believe we have not handled your data properly, you can lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
+  <p>You can exercise your rights of <strong>access, rectification, erasure, objection, restriction of processing and portability</strong>, and withdraw your consent at any time, by writing to <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a> and stating which right you wish to exercise. We may ask you to prove your identity.</p>
+  <p>You also have the right to lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es" rel="noopener">www.aepd.es</a>).</p>
 
   <h2>8. Security</h2>
   <p>We apply appropriate technical and organisational measures to protect your data against loss, unauthorised access or misuse, in line with our duty of professional secrecy.</p>
@@ -273,6 +280,7 @@ footer a:hover{color:var(--primary)}
     <li><a href="aviso-legal.html" data-t="Aviso legal|Avís legal|Legal notice">Aviso legal</a></li>
     <li><a href="politica-privacidad.html" data-t="Política de privacidad|Política de privacitat|Privacy policy">Política de privacidad</a></li>
     <li><a href="politica-cookies.html" data-t="Política de cookies|Política de galetes|Cookie policy">Política de cookies</a></li>
+    <li><a href="#" data-cookies data-t="Configurar cookies|Configurar galetes|Cookie settings">Configurar cookies</a></li>
   </ul>
 </div></footer>
 
@@ -296,8 +304,7 @@ document.querySelectorAll(".langsw button").forEach(b=>b.addEventListener("click
 let saved=new URLSearchParams(location.search).get("lang"); if(!saved){ try{ saved=localStorage.getItem("lang"); }catch(e){} }
 setLang(LANGS.includes(saved) ? saved : "es");
 </script>
-<!-- Estadísticas de visitas (GoatCounter, sin cookies) -->
-<script data-goatcounter="https://cobratudespidoya.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<!-- Banner de cookies y Google Analytics (solo con consentimiento) -->
+<script src="cookies.js"></script>
 </body>
 </html>

@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aviso legal · Defensa Laboral</title>
+<title>Aviso legal · Cobra tu despido ya</title>
 <meta name="robots" content="noindex, follow">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -34,7 +37,11 @@ a{color:var(--primary)}
 header{position:sticky; top:0; z-index:10; background:color-mix(in srgb,var(--paper) 90%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
 header .wrap{display:flex; align-items:center; gap:16px; padding-block:12px; max-width:1100px}
 .brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); margin-right:auto; font-family:var(--display); font-weight:800; letter-spacing:-.02em}
-.brand svg{width:32px; height:32px; flex:none}
+.brand .logo{height:50px; width:auto; display:block}
+.brand .logo-dark, .brand .logo-icon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo-light{display:none} :root:not([data-theme="light"]) .brand .logo-dark{display:block}}
+:root[data-theme="dark"] .brand .logo-light{display:none} :root[data-theme="dark"] .brand .logo-dark{display:block}
+@media(max-width:600px){.brand .logo{display:none!important} .brand .logo-icon{display:block; width:36px; height:36px}}
 .langsw{display:flex; border:1.5px solid var(--line-strong); border-radius:6px; overflow:hidden; flex:none}
 .langsw button{font-family:var(--mono); font-size:.72rem; font-weight:600; letter-spacing:.08em; padding:7px 10px; border:0; background:transparent; color:var(--ink-2); cursor:pointer}
 .langsw button[aria-pressed="true"]{background:var(--primary); color:var(--on-primary)}
@@ -60,12 +67,9 @@ footer a:hover{color:var(--primary)}
 
 <header><div class="wrap">
   <a class="brand" href="index.html">
-    <svg viewBox="0 0 40 40" aria-hidden="true">
-      <rect width="40" height="40" rx="7" fill="var(--primary)"/>
-      <path d="M20 8.5 L30 12.5 V21 c0 6.2-4.2 9.4-10 10.9C14.2 30.4 10 27.2 10 21 v-8.5z" fill="none" stroke="var(--on-primary)" stroke-width="2.1" stroke-linejoin="round"/>
-      <path d="M15.4 20.2 L18.8 23.6 L25.2 16.6" fill="none" stroke="var(--on-primary)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    Defensa Laboral
+    <img class="logo logo-light" src="img/logo-cobratudespidoya.svg" width="264" height="50" alt="Cobra tu despido ya · Solo cobramos si tú cobras">
+    <img class="logo logo-dark" src="img/logo-cobratudespidoya-blanco.svg" width="264" height="50" alt="Cobra tu despido ya · Solo cobramos si tú cobras">
+    <img class="logo-icon" src="img/icono-cobratudespidoya.svg" width="36" height="36" alt="Cobra tu despido ya">
   </a>
   <div class="langsw" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang="es" aria-pressed="true">ES</button>
@@ -77,7 +81,7 @@ footer a:hover{color:var(--primary)}
 <main class="wrap">
 
 <!-- ══ CASTELLANO ══ -->
-<article class="lb on" lang="es" data-title="Aviso legal · Defensa Laboral">
+<article class="lb on" lang="es" data-title="Aviso legal · Cobra tu despido ya">
   <a class="back" href="index.html">← Volver a la web</a>
   <h1>Aviso legal</h1>
   <p class="upd">Última actualización: septiembre de 2026</p>
@@ -85,10 +89,10 @@ footer a:hover{color:var(--primary)}
   <h2>1. Datos identificativos</h2>
   <p>En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSICE), se informa de los datos del titular de este sitio web:</p>
   <div class="data">
-    <p><strong>Titular:</strong> Estela Martín Urbano (nombre comercial: «Defensa Laboral»)</p>
+    <p><strong>Titular:</strong> Estela Martín Urbano (nombre comercial: «Cobra tu despido ya»)</p>
     <p><strong>NIF:</strong> 39723873K</p>
     <p><strong>Domicilio profesional:</strong> C/ Roger de Llúria 118, 4-1, 08037 Barcelona</p>
-    <p><strong>Correo electrónico:</strong> <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a></p>
+    <p><strong>Correo electrónico:</strong> <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
     <p><strong>Teléfono:</strong> 649 29 79 29</p>
     <p><strong>Profesión regulada:</strong> Abogada, título profesional expedido en España. Colegiada nº 2365 del Ilustre Colegio de la Abogacía de Tarragona (ICAT).</p>
   </div>
@@ -110,7 +114,7 @@ footer a:hover{color:var(--primary)}
   <p>El titular procura que la información del sitio sea correcta y esté actualizada, pero no garantiza la ausencia de errores ni se responsabiliza de las decisiones tomadas únicamente a partir de ella. Tampoco responde de interrupciones del servicio por causas técnicas ajenas a su control.</p>
 
   <h2>7. Propiedad intelectual e industrial</h2>
-  <p>Los textos, el diseño, las imágenes, el código y la marca «Defensa Laboral» pertenecen al titular o se utilizan con la debida autorización. Queda prohibida su reproducción, distribución o transformación sin autorización expresa, salvo para uso personal y privado.</p>
+  <p>Los textos, el diseño, las imágenes, el código y la marca «Cobra tu despido ya» pertenecen al titular o se utilizan con la debida autorización. Queda prohibida su reproducción, distribución o transformación sin autorización expresa, salvo para uso personal y privado.</p>
 
   <h2>8. Enlaces externos</h2>
   <p>Los enlaces a sitios de terceros se ofrecen solo a título informativo. El titular no controla ni se hace responsable de sus contenidos.</p>
@@ -123,7 +127,7 @@ footer a:hover{color:var(--primary)}
 </article>
 
 <!-- ══ CATALÀ ══ -->
-<article class="lb" lang="ca" data-title="Avís legal · Defensa Laboral">
+<article class="lb" lang="ca" data-title="Avís legal · Cobra tu despido ya">
   <a class="back" href="index.html">← Tornar al web</a>
   <h1>Avís legal</h1>
   <p class="upd">Darrera actualització: setembre de 2026</p>
@@ -131,10 +135,10 @@ footer a:hover{color:var(--primary)}
   <h2>1. Dades identificatives</h2>
   <p>En compliment de l'article 10 de la Llei 34/2002, de serveis de la societat de la informació i de comerç electrònic (LSSICE), s'informa de les dades del titular d'aquest lloc web:</p>
   <div class="data">
-    <p><strong>Titular:</strong> Estela Martín Urbano (nom comercial: «Defensa Laboral»)</p>
+    <p><strong>Titular:</strong> Estela Martín Urbano (nom comercial: «Cobra tu despido ya»)</p>
     <p><strong>NIF:</strong> 39723873K</p>
     <p><strong>Domicili professional:</strong> C/ Roger de Llúria 118, 4-1, 08037 Barcelona</p>
-    <p><strong>Correu electrònic:</strong> <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a></p>
+    <p><strong>Correu electrònic:</strong> <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
     <p><strong>Telèfon:</strong> 649 29 79 29</p>
     <p><strong>Professió regulada:</strong> Advocada, títol professional expedit a Espanya. Col·legiada núm. 2365 de l'Il·lustre Col·legi de l'Advocacia de Tarragona (ICAT).</p>
   </div>
@@ -156,7 +160,7 @@ footer a:hover{color:var(--primary)}
   <p>El titular procura que la informació del lloc sigui correcta i estigui actualitzada, però no garanteix l'absència d'errors ni es responsabilitza de les decisions preses únicament a partir d'aquesta informació. Tampoc no respon d'interrupcions del servei per causes tècniques alienes al seu control.</p>
 
   <h2>7. Propietat intel·lectual i industrial</h2>
-  <p>Els textos, el disseny, les imatges, el codi i la marca «Defensa Laboral» pertanyen al titular o s'utilitzen amb la deguda autorització. Queda prohibida la seva reproducció, distribució o transformació sense autorització expressa, llevat de l'ús personal i privat.</p>
+  <p>Els textos, el disseny, les imatges, el codi i la marca «Cobra tu despido ya» pertanyen al titular o s'utilitzen amb la deguda autorització. Queda prohibida la seva reproducció, distribució o transformació sense autorització expressa, llevat de l'ús personal i privat.</p>
 
   <h2>8. Enllaços externs</h2>
   <p>Els enllaços a llocs de tercers s'ofereixen només a títol informatiu. El titular no en controla els continguts ni se'n fa responsable.</p>
@@ -169,7 +173,7 @@ footer a:hover{color:var(--primary)}
 </article>
 
 <!-- ══ ENGLISH ══ -->
-<article class="lb" lang="en" data-title="Legal notice · Defensa Laboral">
+<article class="lb" lang="en" data-title="Legal notice · Cobra tu despido ya">
   <a class="back" href="index.html">← Back to the website</a>
   <h1>Legal notice</h1>
   <p class="upd">Last updated: September 2026</p>
@@ -177,10 +181,10 @@ footer a:hover{color:var(--primary)}
   <h2>1. Identification details</h2>
   <p>In accordance with article 10 of Spanish Law 34/2002 on information society services and e-commerce (LSSICE), the owner of this website is:</p>
   <div class="data">
-    <p><strong>Owner:</strong> Estela Martín Urbano (trade name: “Defensa Laboral”)</p>
+    <p><strong>Owner:</strong> Estela Martín Urbano (trade name: “Cobra tu despido ya”)</p>
     <p><strong>Tax ID (NIF):</strong> 39723873K</p>
     <p><strong>Professional address:</strong> C/ Roger de Llúria 118, 4-1, 08037 Barcelona, Spain</p>
-    <p><strong>Email:</strong> <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a></p>
+    <p><strong>Email:</strong> <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
     <p><strong>Phone:</strong> +34 649 29 79 29</p>
     <p><strong>Regulated profession:</strong> Lawyer (abogada), professional title issued in Spain. Member no. 2365 of the Tarragona Bar Association (Il·lustre Col·legi de l'Advocacia de Tarragona, ICAT).</p>
   </div>
@@ -202,7 +206,7 @@ footer a:hover{color:var(--primary)}
   <p>The owner strives to keep the information on the site accurate and up to date, but does not guarantee that it is free from errors and is not liable for decisions made solely on the basis of it. Nor is the owner liable for service interruptions due to technical causes beyond their control.</p>
 
   <h2>7. Intellectual and industrial property</h2>
-  <p>The texts, design, images, code and the “Defensa Laboral” brand belong to the owner or are used with due authorisation. Reproduction, distribution or modification without express permission is prohibited, except for personal and private use.</p>
+  <p>The texts, design, images, code and the “Cobra tu despido ya” brand belong to the owner or are used with due authorisation. Reproduction, distribution or modification without express permission is prohibited, except for personal and private use.</p>
 
   <h2>8. External links</h2>
   <p>Links to third-party sites are provided for information only. The owner does not control them and is not responsible for their content.</p>
@@ -222,6 +226,7 @@ footer a:hover{color:var(--primary)}
     <li><a href="aviso-legal.html" data-t="Aviso legal|Avís legal|Legal notice">Aviso legal</a></li>
     <li><a href="politica-privacidad.html" data-t="Política de privacidad|Política de privacitat|Privacy policy">Política de privacidad</a></li>
     <li><a href="politica-cookies.html" data-t="Política de cookies|Política de galetes|Cookie policy">Política de cookies</a></li>
+    <li><a href="#" data-cookies data-t="Configurar cookies|Configurar galetes|Cookie settings">Configurar cookies</a></li>
   </ul>
 </div></footer>
 
@@ -245,8 +250,7 @@ document.querySelectorAll(".langsw button").forEach(b=>b.addEventListener("click
 let saved=new URLSearchParams(location.search).get("lang"); if(!saved){ try{ saved=localStorage.getItem("lang"); }catch(e){} }
 setLang(LANGS.includes(saved) ? saved : "es");
 </script>
-<!-- Estadísticas de visitas (GoatCounter, sin cookies) -->
-<script data-goatcounter="https://cobratudespidoya.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<!-- Banner de cookies y Google Analytics (solo con consentimiento) -->
+<script src="cookies.js"></script>
 </body>
 </html>

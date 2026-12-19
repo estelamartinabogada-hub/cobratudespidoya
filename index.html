@@ -3,15 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Despido Cero Riesgo</title>
-<meta name="description" content="Abogados laboralistas especializados en despidos en Cataluña. Haz el test de viabilidad gratuito y, si tu caso es viable, recibe 10 minutos de asesoramiento gratuito. Sin provisión de fondos: si no cobras, no cobramos. Te atendemos en castellano, catalán e inglés.">
+<title>Abogado despidos Barcelona | Solo cobramos si tú cobras | Cobra tu despido ya</title>
+<meta name="description" content="Abogados especialistas en despidos en Barcelona y Cataluña. Sin provisión de fondos: solo cobramos si tú cobras. Test gratuito en 2 minutos. Tienes 20 días hábiles para reclamar.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#3F6FA3">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cobratudespidoya.es/">
-<meta property="og:title" content="¿Te han despedido? Reclamamos tu indemnización sin que adelantes nada">
-<meta property="og:description" content="Abogados laboralistas en Barcelona, Girona, Tarragona y Lleida. Test de viabilidad gratuito y 10 minutos de asesoramiento gratuito.">
-<meta property="og:image" content="https://cobratudespidoya.es/foto-portada.jpg">
+<meta property="og:title" content="¿Te han despedido? Solo cobramos si tú cobras | Cobra tu despido ya">
+<meta property="og:description" content="Abogados especialistas en despidos en Barcelona y Cataluña. Sin provisión de fondos. Test gratuito en 2 minutos.">
+<meta property="og:image" content="https://cobratudespidoya.es/img/og-image-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cobra tu despido ya · Solo cobramos si tú cobras">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="ca_ES">
 <meta property="og:locale:alternate" content="en_GB">
@@ -20,6 +23,9 @@
 <link rel="alternate" hreflang="en" href="https://cobratudespidoya.es/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://cobratudespidoya.es/">
 
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -46,6 +52,8 @@
   --alert-soft:#F9ECEA;
   --ok:#3B7C66;
   --ok-soft:#E4F1EB;
+  --amber:#F6CD85;
+  --on-amber:#1E3A5F;
   --shadow:0 1px 2px rgba(37,50,63,.04), 0 10px 28px -16px rgba(37,50,63,.18);
   --shadow-lift:0 2px 6px rgba(37,50,63,.06), 0 20px 44px -22px rgba(63,111,163,.30);
 
@@ -67,6 +75,7 @@
     --ochre:#D9BC82; --ochre-soft:#2E291A;
     --alert:#DD9189; --alert-soft:#342421;
     --ok:#86C4AA; --ok-soft:#1A2E28;
+    --amber:#4E3F22; --on-amber:#F4DEAE;
     --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 30px -16px rgba(0,0,0,.8);
     --shadow-lift:0 2px 8px rgba(0,0,0,.55), 0 24px 54px -22px rgba(0,0,0,.9);
   }
@@ -78,6 +87,7 @@
   --ochre:#D9BC82; --ochre-soft:#2E291A;
   --alert:#DD9189; --alert-soft:#342421;
   --ok:#86C4AA; --ok-soft:#1A2E28;
+  --amber:#4E3F22; --on-amber:#F4DEAE;
   --shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 30px -16px rgba(0,0,0,.8);
   --shadow-lift:0 2px 8px rgba(0,0,0,.55), 0 24px 54px -22px rgba(0,0,0,.9);
 }
@@ -119,6 +129,8 @@ section{padding-block:clamp(52px,7vw,84px)}
 .btn-primary:hover{transform:translateY(-2px); box-shadow:var(--shadow-lift)}
 .btn-ghost{background:transparent; color:var(--ink); border-color:var(--line-strong)}
 .btn-ghost:hover{border-color:var(--primary); color:var(--primary)}
+.btn-outline{background:transparent; color:var(--primary); border-color:var(--primary)}
+.btn-outline:hover{background:var(--primary-soft); transform:translateY(-2px)}
 .btn-ochre{background:var(--ochre); color:#fff}
 :root[data-theme="dark"] .btn-ochre{color:#2A1F08}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn-ochre{color:#2A1F08}}
@@ -127,16 +139,18 @@ section{padding-block:clamp(52px,7vw,84px)}
 .cta-row{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px}
 
 /* --- Barra de plazo --- */
-.topbar{background:var(--alert); color:#fff; font-family:var(--mono); font-size:var(--fs-sm)}
-:root[data-theme="dark"] .topbar{color:#2A0F0B}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .topbar{color:#2A0F0B}}
+.topbar{background:var(--amber); color:var(--on-amber); font-family:var(--mono); font-size:var(--fs-sm)}
 .topbar .wrap{display:flex; gap:10px; align-items:center; justify-content:center; padding-block:9px; text-align:center; flex-wrap:wrap}
 
 /* --- Cabecera --- */
 header.nav{position:sticky; top:0; z-index:50; background:color-mix(in srgb,var(--paper) 90%, transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex; align-items:center; gap:18px; padding-block:12px}
 .brand{display:flex; align-items:center; gap:10px; text-decoration:none; margin-right:auto}
-.brand-mark{width:34px; height:34px; flex:none}
+.brand .logo{height:50px; width:auto; display:block}
+.brand .logo-dark, .brand .logo-icon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo-light{display:none} :root:not([data-theme="light"]) .brand .logo-dark{display:block}}
+:root[data-theme="dark"] .brand .logo-light{display:none} :root[data-theme="dark"] .brand .logo-dark{display:block}
+@media(max-width:600px){.brand .logo{display:none!important} .brand .logo-icon{display:block; width:36px; height:36px}}
 .brand-txt{display:flex; flex-direction:column; line-height:1.05}
 .brand-txt strong{font-family:var(--display); font-weight:800; font-size:1.02rem; letter-spacing:-.02em}
 .brand-txt span{font-family:var(--mono); font-size:.62rem; letter-spacing:.17em; text-transform:uppercase; color:var(--ink-2)}
@@ -166,6 +180,7 @@ h1 em{
   background-image:linear-gradient(var(--ochre),var(--ochre));
   background-size:100% .15em; background-position:0 92%; background-repeat:no-repeat;
 }
+.hero-note{font-size:var(--fs-sm); color:var(--ink-2); margin-top:14px; max-width:52ch}
 .chips{display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 0; list-style:none; padding:0}
 .chips li{
   font-family:var(--mono); font-size:var(--fs-xs); letter-spacing:.03em;
@@ -201,6 +216,24 @@ h1 em{
   flex:none; width:38px; height:38px; border-radius:50%; display:grid; place-items:center;
   background:var(--primary); color:var(--on-primary); font-family:var(--mono); font-weight:600;
 }
+/* --- Por qué --- */
+.why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:28px}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr}}
+.why-card{background:var(--surface); border:1.5px solid var(--line); border-radius:var(--r-lg); padding:24px; box-shadow:var(--shadow)}
+.why-card svg{width:34px; height:34px; color:var(--primary); margin-bottom:12px; display:block}
+.why-card h3{font-size:1.08rem; margin:0 0 6px}
+.why-card p{font-size:.97rem; color:var(--ink-2)}
+
+/* --- Contacto directo --- */
+#contacto{padding-top:0}
+.direct{max-width:720px; margin:0 auto; text-align:center; background:var(--primary-soft); border-radius:var(--r-lg); padding:clamp(24px,4vw,40px)}
+.direct .prose{margin-inline:auto}
+.direct .cta-row{justify-content:center}
+.direct .alt{font-family:var(--mono); font-size:var(--fs-xs); margin-top:16px; overflow-wrap:anywhere}
+.direct .alt a, .direct .note a{color:var(--primary)}
+.direct .note{font-size:var(--fs-xs); color:var(--ink-2); margin-top:10px}
+.btn svg{width:20px; height:20px; flex:none}
+
 .steps h3{font-size:1.08rem; margin:6px 0 4px}
 .steps p{font-size:.97rem; color:var(--ink-2)}
 .photo{margin:0}
@@ -289,6 +322,8 @@ input:focus,select:focus{border-color:var(--primary); outline:none; box-shadow:0
 .exception{margin-top:20px; padding:16px 18px; border:1.5px solid var(--ochre); background:var(--ochre-soft); border-radius:var(--r)}
 .exception strong{display:block; font-family:var(--display); font-weight:700; font-size:.95rem; color:var(--ochre); margin-bottom:6px}
 .exception p{font-size:.92rem; color:var(--ink-2); line-height:1.6}
+.bio{margin-top:24px; padding:16px 18px; background:var(--surface); border:1.5px solid var(--line); border-left:4px solid var(--primary); border-radius:var(--r); font-size:.95rem; color:var(--ink-2); line-height:1.6}
+.bio strong{color:var(--ink); font-family:var(--display)}
 
 /* --- Quiénes somos --- */
 .about-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(28px,5vw,56px); align-items:center}
@@ -321,6 +356,8 @@ details .ans strong{color:var(--ink)}
 .finale h2{margin-bottom:12px}
 .finale p{max-width:54ch; margin-inline:auto; opacity:.92; font-size:var(--fs-md)}
 .finale .cta-row{justify-content:center}
+.finale .btn-outline{color:var(--on-primary); border-color:var(--on-primary)}
+.finale .btn-outline:hover{background:color-mix(in srgb, var(--on-primary) 12%, transparent)}
 
 /* --- Pie --- */
 footer{background:var(--surface); border-top:1px solid var(--line); padding-block:36px 30px}
@@ -330,9 +367,9 @@ footer a:hover{color:var(--primary)}
 .legalid{margin-top:22px; padding-top:18px; border-top:1px solid var(--line); font-family:var(--mono); font-size:var(--fs-xs); color:var(--ink-2); line-height:1.9}
 .legalid a{text-decoration:underline}
 
-.sticky-cta{position:fixed; left:14px; right:14px; bottom:14px; z-index:60; display:none}
-@media(max-width:700px){.sticky-cta{display:block} footer{padding-bottom:92px}}
-.sticky-cta .btn{box-shadow:var(--shadow-lift)}
+.sticky-cta{position:fixed; left:14px; right:14px; bottom:14px; z-index:60; display:none; gap:10px}
+@media(max-width:700px){.sticky-cta{display:flex} footer{padding-bottom:92px}}
+.sticky-cta .btn{box-shadow:var(--shadow-lift); flex:1; padding-inline:10px; font-size:.88rem; white-space:nowrap}
 .skip{position:absolute; left:-9999px}
 .skip:focus{left:12px; top:12px; z-index:99; background:var(--surface); padding:10px 14px; border-radius:var(--r)}
 </style>
@@ -343,26 +380,22 @@ footer a:hover{color:var(--primary)}
 
 <!-- ══ BARRA DE PLAZO ══ -->
 <div class="topbar"><div class="wrap">
-  <span data-i18n="topbar">⏳ Solo tienes 20 días hábiles desde el despido para reclamar.</span>
-  <a href="#test" style="color:inherit" data-i18n-html="topbarLink"><b>Haz el test ahora →</b></a>
+  <span data-i18n-html="topbar">⏱ <b>Tienes 20 días hábiles para reclamar un despido.</b> No esperes a consultar tu caso.</span>
+  <a href="#contacto" style="color:inherit" data-i18n-html="topbarLink"><b>Consulta tu caso →</b></a>
 </div></div>
 
 <!-- ══ CABECERA ══ -->
 <header class="nav"><div class="wrap">
   <a class="brand" href="#top">
-    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-      <rect width="40" height="40" rx="7" fill="var(--primary)"/>
-      <path d="M20 8.5 L30 12.5 V21 c0 6.2-4.2 9.4-10 10.9C14.2 30.4 10 27.2 10 21 v-8.5z" fill="none" stroke="var(--on-primary)" stroke-width="2.1" stroke-linejoin="round"/>
-      <path d="M15.4 20.2 L18.8 23.6 L25.2 16.6" fill="none" stroke="var(--on-primary)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    <span class="brand-txt">
-      <strong data-i18n="brand">Defensa Laboral</strong>
-      <span data-i18n="brandSub">Despidos · Catalunya</span>
-    </span>
+    <img class="logo logo-light" src="img/logo-cobratudespidoya.svg" width="264" height="50" alt="Cobra tu despido ya · Solo cobramos si tú cobras">
+    <img class="logo logo-dark" src="img/logo-cobratudespidoya-blanco.svg" width="264" height="50" alt="Cobra tu despido ya · Solo cobramos si tú cobras">
+    <img class="logo-icon" src="img/icono-cobratudespidoya.svg" width="36" height="36" alt="Cobra tu despido ya">
   </a>
   <nav class="navlinks">
-    <a href="#test" data-i18n="navTest">Test</a>
+    <a href="#como-funciona" data-i18n="navHow">Cómo funciona</a>
     <a href="#honorarios" data-i18n="navFees">Honorarios</a>
+    <a href="#test" data-i18n="navTest">Test gratuito</a>
+    <a href="blog/index.html" data-i18n="navBlog">Blog</a>
     <a href="#faq" data-i18n="navFaq">Preguntas</a>
   </nav>
   <div class="langsw" role="group" aria-label="Idioma">
@@ -370,7 +403,7 @@ footer a:hover{color:var(--primary)}
     <button type="button" data-lang="ca" aria-pressed="false">CA</button>
     <button type="button" data-lang="en" aria-pressed="false">EN</button>
   </div>
-  <a href="#test" class="btn btn-primary btn-sm" data-i18n="navCta">Test gratuito</a>
+  <a href="#contacto" class="btn btn-primary btn-sm" data-i18n="navCta">Consulta tu caso</a>
 </div></header>
 
 <main>
@@ -387,39 +420,65 @@ footer a:hover{color:var(--primary)}
   </svg>
   <div class="wrap"><div class="hero-grid">
     <div>
-      <span class="eyebrow" data-i18n="heroEyebrow">Abogados de despidos · Toda Cataluña</span>
-      <h1 data-i18n-html="heroH1">Te han despedido. Lo reclamamos y tú <em>no adelantas ni un euro</em>.</h1>
-      <p class="lede prose" data-i18n-html="heroLede">Haz el test gratuito: en dos minutos sabrás si tu caso es viable. Si lo es, te contactamos y tienes <strong>10 minutos de asesoramiento gratuito</strong>. Y si tú no cobras, nosotros no cobramos.</p>
+      <span class="eyebrow" data-i18n="heroEyebrow">Abogados especialistas en despidos · Barcelona y Cataluña</span>
+      <h1 data-i18n-html="heroH1">¿Te han despedido? Reclamamos lo que te corresponde. <em>Solo cobramos si tú cobras.</em></h1>
+      <p class="lede prose" data-i18n-html="heroLede">Estudiamos tu caso y te explicamos tus opciones con claridad. Sin provisión de fondos y sin pagar honorarios si no obtienes resultado.</p>
       <div class="cta-row">
-        <a href="#test" class="btn btn-primary" data-i18n="heroCta">Hacer el test gratuito · 2 min</a>
+        <a href="#contacto" class="btn btn-primary" data-i18n="heroContact">Consulta tu caso ahora</a>
+        <a href="#test" class="btn btn-outline" data-i18n="heroCta">Haz el test gratuito · 2 min</a>
       </div>
+      <p class="hero-note" data-i18n="heroNote">El plazo para impugnar un despido es de 20 días hábiles. Cuanto antes nos consultes, más opciones tendrás.</p>
       <ul class="chips">
         <li data-i18n="chip1">✓ Sin provisión de fondos</li>
-        <li data-i18n="chip2">✓ 10 min de asesoramiento gratis</li>
-        <li data-i18n="chip3">✓ Te atendemos en castellano, catalán e inglés</li>
+        <li data-i18n="chip2">✓ 10 minutos de asesoramiento inicial gratuito</li>
+        <li data-i18n="chip3">✓ Atención en castellano, catalán e inglés</li>
       </ul>
     </div>
     <figure class="hero-photo">
-      <img src="foto-portada.jpg" width="900" height="1350" alt="Abogada del equipo con maletín a la entrada del juzgado" data-i18n-alt="altHero">
-      <figcaption data-i18n-html="heroBadge">No cobramos si tú no cobras<span>Honorarios solo a resultado</span></figcaption>
+      <img src="foto-portada.jpg" width="900" height="1350" alt="Abogada experta en derecho laboral, con maletín a la entrada del juzgado" data-i18n-alt="altHero">
+      <figcaption data-i18n-html="heroBadge">Solo cobramos si tú cobras<span>Honorarios solo a resultado</span></figcaption>
     </figure>
   </div></div>
 </div>
 
+<!-- ══ POR QUÉ ══ -->
+<section id="por-que">
+  <div class="wrap">
+    <h2 data-i18n="whyH">Por qué Cobra tu despido ya</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg>
+        <h3 data-i18n="why1h">Solo despidos. Solo trabajadores.</h3>
+        <p data-i18n="why1p">Nos dedicamos al derecho laboral desde el lado del trabajador. No asesoramos a empresas en despidos.</p>
+      </div>
+      <div class="why-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M10 2h4"/></svg>
+        <h3 data-i18n="why2h">El tiempo cuenta.</h3>
+        <p data-i18n="why2p">Tienes 20 días hábiles, contados desde el día siguiente al despido, para reclamar. Te respondemos con rapidez para que no pierdas opciones.</p>
+      </div>
+      <div class="why-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 6.5A7 7 0 1 0 17.5 17.5M4 10.5h9M4 13.5h9"/></svg>
+        <h3 data-i18n="why3h">Solo cobramos si tú cobras.</h3>
+        <p data-i18n="why3p">Sin provisión de fondos. Nuestros honorarios son un porcentaje de lo que consigas. Si no obtienes nada, no pagas honorarios.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ══ CÓMO FUNCIONA ══ -->
-<section class="alt-bg">
+<section class="alt-bg" id="como-funciona">
   <div class="wrap how-grid">
     <div>
       <span class="eyebrow" data-i18n="howEyebrow">Cómo funciona</span>
       <h2 data-i18n="howH">Tres sencillos pasos</h2>
       <ol class="steps">
-        <li><span class="n">1</span><div><h3 data-i18n="s1h">Haces el test</h3><p data-i18n="s1p">Siete preguntas, gratis y sin dar tus datos. Te dice al momento si tu caso es viable.</p></div></li>
-        <li><span class="n">2</span><div><h3 data-i18n="s2h">Si es viable, nos escribes</h3><p data-i18n="s2p">El propio test te prepara el correo con tus respuestas. Solo añades tu nombre y teléfono.</p></div></li>
-        <li><span class="n">3</span><div><h3 data-i18n="s3h">Te contactamos nosotros</h3><p data-i18n="s3p">10 minutos de asesoramiento gratuito. Si seguimos adelante, reclamamos en conciliación y, si hace falta, en el juzgado.</p></div></li>
+        <li><span class="n">1</span><div><h3 data-i18n="s1h">Cuéntanos tu caso</h3><p data-i18n="s1p">Haz el test (2 minutos) o escríbenos directamente.</p></div></li>
+        <li><span class="n">2</span><div><h3 data-i18n="s2h">Lo estudiamos</h3><p data-i18n="s2p">Te explicamos si es viable y cuánto podrías reclamar, con 10 minutos de asesoramiento gratuito.</p></div></li>
+        <li><span class="n">3</span><div><h3 data-i18n="s3h">Lo reclamamos</h3><p data-i18n="s3p">Si decides seguir, firmas la hoja de encargo y nos ocupamos de todo. Solo cobramos si tú cobras.</p></div></li>
       </ol>
     </div>
     <figure class="photo">
-      <img src="foto-equipo.jpg" width="1400" height="933" loading="lazy" alt="Miembros del equipo de abogados, en el despacho y a la salida del juzgado" data-i18n-alt="altTeam">
+      <img src="foto-equipo.jpg" width="1400" height="933" loading="lazy" alt="Abogados expertos en derecho laboral, en el despacho y a la salida del juzgado" data-i18n-alt="altTeam">
     </figure>
   </div>
 </section>
@@ -519,16 +578,30 @@ footer a:hover{color:var(--primary)}
   </div>
 </section>
 
+<!-- ══ CONTACTO DIRECTO ══ -->
+<section id="contacto">
+  <div class="wrap"><div class="direct">
+    <h2 data-i18n="ctH">Consulta tu caso sin compromiso</h2>
+    <p class="lede prose" data-i18n="ctP">Si prefieres no hacer el test, escríbenos por WhatsApp o por correo. Te respondemos lo antes posible.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary wa-link" href="https://wa.me/34649297929" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.4z"/><path d="M9.2 8.2c-.4 3.3 3.3 7 6.6 6.6l.9-1.6-2-1.1-.9.9c-1.1-.5-2.3-1.7-2.8-2.8l.9-.9-1.1-2z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+      <a class="btn btn-outline" id="mailLink" href="mailto:cobratudespidoya@gmail.com?subject=Consulta%20despido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><span data-i18n="ctMail">Correo</span></a>
+    </div>
+    <p class="alt" data-i18n-html="ctAlt">O escríbenos a <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a></p>
+    <p class="note" data-i18n-html="ctNote">Al escribirnos aceptas que tratemos tus datos únicamente para responder a tu consulta. <a href="politica-privacidad.html">Política de privacidad</a>.</p>
+  </div></div>
+</section>
+
 <!-- ══ HONORARIOS ══ -->
 <section id="honorarios" class="alt-bg">
   <div class="wrap">
     <span class="eyebrow" data-i18n="feeEyebrow">Honorarios</span>
-    <h2 data-i18n="feeH">No cobramos si tú no cobras</h2>
-    <p class="lede prose" data-i18n="feeLede">Cobramos un porcentaje de lo que efectivamente ingreses. Sin provisión de fondos, sin cuotas y sin gastos de apertura. Si el caso se pierde, no nos debes nada.</p>
+    <h2 data-i18n="feeH">Solo cobramos si tú cobras</h2>
+    <p class="lede prose" data-i18n="feeLede">Sabemos que acabas de perder tu empleo. Por eso no te pedimos dinero por adelantado: nuestros honorarios dependen del resultado.</p>
 
     <div class="zero">
       <div><strong>0 €</strong><span data-i18n="z1">de provisión de fondos</span></div>
-      <div><strong>0 €</strong><span data-i18n="z2">si perdemos el caso</span></div>
+      <div><strong>0 €</strong><span data-i18n="z2">de honorarios si no obtienes resultado</span></div>
       <div><strong>10 min</strong><span data-i18n="z3">de asesoramiento inicial gratuito</span></div>
     </div>
 
@@ -544,20 +617,20 @@ footer a:hover{color:var(--primary)}
         <div class="ex" data-i18n-html="fee2e">Ejemplo: indemnización de <b>5.000 €</b><br>20 % → <b>1.000 €</b> + IVA → <b>1.210 €</b></div>
       </div>
     </div>
-    <p class="note prose" data-i18n-html="feeNote">A los honorarios se suma el <strong>IVA (21 %)</strong> o el impuesto que corresponda al facturar. La factura se emite <strong>después</strong> de que hayas cobrado. <strong>El encargo se entiende aceptado únicamente con la hoja de encargo firmada.</strong></p>
+    <p class="note prose" data-i18n-html="feeNote"><strong>Transparencia total.</strong> A los honorarios se suma el <strong>IVA (21 %)</strong> o el impuesto que corresponda al facturar. La factura se emite solo <strong>después</strong> de que cobres. <strong>El encargo se entiende aceptado únicamente con la hoja de encargo firmada</strong>, donde figuran todas las condiciones.</p>
 
     <div class="exception">
-      <strong data-i18n="fogH">El único gasto que puede tocarte</strong>
-      <p data-i18n="fogP">Si la empresa es insolvente y hay que acudir al FOGASA, la ley exige un poder notarial de representación. Cuesta entre 60 y 75 € y lo pagas directamente a la notaría. Te avisamos antes.</p>
+      <strong data-i18n="fogH">El único gasto que tendrás</strong>
+      <p data-i18n="fogP">Al empezar, firmas ante notario un poder de representación para que podamos actuar en tu nombre. Eliges tú la notaría y le pagas directamente. No es un honorario nuestro.</p>
     </div>
   </div>
 </section>
 
 <!-- ══ QUIÉNES SOMOS ══ -->
-<section>
+<section id="quienes-somos">
   <div class="wrap about-grid">
     <figure class="photo">
-      <img src="foto-despacho.jpg" width="1100" height="1100" loading="lazy" alt="Cuatro miembros del equipo de abogados" data-i18n-alt="altAbout">
+      <img src="foto-despacho.jpg" width="1100" height="1100" loading="lazy" alt="Abogados expertos en derecho laboral del despacho" data-i18n-alt="altAbout">
     </figure>
     <div>
       <span class="eyebrow" data-i18n="aboutEyebrow">Quiénes somos</span>
@@ -568,6 +641,7 @@ footer a:hover{color:var(--primary)}
         <li data-i18n="ab2">Asesoramiento por teléfono o videollamada: no hace falta que te desplaces</li>
         <li data-i18n="ab3">Te explicamos tu caso sin jerga. Te atendemos en castellano, catalán e inglés</li>
       </ul>
+      <p class="bio" data-i18n-html="aboutBio"><strong>Estela Martín Urbano, directora del despacho.</strong> Abogada laboralista, colegiada en el ICAT y con despacho en Barcelona. Decana emérita del Ilustre Colegio de la Abogacía de Tarragona. Máster en Derecho Laboral y de la Seguridad Social. Profesora de Seguridad Social y Prevención de Riesgos Laborales en la Universidad Pompeu Fabra de Barcelona. Más de 16 años de experiencia en derecho laboral y de la Seguridad Social.</p>
     </div>
   </div>
 </section>
@@ -581,8 +655,16 @@ footer a:hover{color:var(--primary)}
     </div>
     <div class="faq">
       <details open>
+        <summary data-i18n="fq6">¿Cuánto tiempo tengo para reclamar?</summary>
+        <div class="ans"><p data-i18n-html="fa6">Con carácter general, <strong>20 días hábiles</strong> a contar desde el día siguiente a la fecha de efectos del despido (no cuentan sábados, domingos ni festivos). La presentación de la papeleta de conciliación suspende el plazo. Cada caso tiene particularidades: consúltanos cuanto antes.</p></div>
+      </details>
+      <details>
         <summary data-i18n="fq1">¿Qué pasa si no ganamos el caso?</summary>
-        <div class="ans"><p data-i18n-html="fa1">No pagas <strong>ningún honorario</strong>. Trabajamos solo a resultado: cobramos un porcentaje de lo que tú ingresas. Si tú no ingresas nada, nosotros tampoco. Por eso hacemos el test antes de aceptar un caso.</p></div>
+        <div class="ans"><p data-i18n-html="fa1">No pagas <strong>ningún honorario</strong>. Trabajamos solo a resultado: cobramos un porcentaje de lo que tú ingresas. Si tú no ingresas nada, nosotros tampoco. Por eso recomendamos hacer el test antes de contactar.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="fq7">¿Puedo reclamar sin adelantar dinero?</summary>
+        <div class="ans"><p data-i18n-html="fa7">Sí. No pedimos provisión de fondos: <strong>solo cobramos si tú cobras</strong>. El único gasto es el poder notarial, que pagas a la notaría que elijas.</p></div>
       </details>
       <details>
         <summary data-i18n="fq2">¿Cuánto cobráis exactamente y cuándo?</summary>
@@ -590,15 +672,27 @@ footer a:hover{color:var(--primary)}
       </details>
       <details>
         <summary data-i18n="fq3">¿Hay algún gasto que sí tenga que pagar yo?</summary>
-        <div class="ans"><p data-i18n-html="fa3">Solo uno, y solo si hay que acudir al <strong>FOGASA</strong> porque la empresa es insolvente: un <strong>poder notarial de representación</strong>, de <strong>60 a 75 €</strong>, que pagas directamente a la notaría. No es un honorario nuestro.</p></div>
+        <div class="ans"><p data-i18n-html="fa3">Solo uno: el <strong>poder notarial de representación</strong>, que se firma al empezar. Eliges tú la notaría y le pagas directamente. No es un honorario nuestro.</p></div>
       </details>
       <details>
-        <summary data-i18n="fq4">Trabajo fuera de Cataluña, ¿podéis llevar mi caso?</summary>
-        <div class="ans"><p data-i18n-html="fa4">Sí, con una condición: el procedimiento obliga a <strong>desplazarse dos veces</strong> (conciliación y juicio). Si la indemnización estimada es <strong>inferior a 2.500 €</strong>, el viaje no compensa y el test te lo indicará. En ese caso te conviene un abogado laboralista de tu provincia.</p></div>
+        <summary data-i18n="fq8">¿Tengo derecho a indemnización?</summary>
+        <div class="ans"><p data-i18n-html="fa8">Depende del tipo de despido y de si es procedente, improcedente o nulo. Con el <a href="#test">test</a> puedes hacer una primera estimación orientativa.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="fq9">¿Qué diferencia hay entre finiquito e indemnización?</summary>
+        <div class="ans"><p data-i18n-html="fa9">El <strong>finiquito</strong> liquida lo que ya te deben (salario pendiente, vacaciones no disfrutadas, pagas extra). La <strong>indemnización</strong> compensa la pérdida del empleo. Son conceptos distintos.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="fq10">¿Tengo que firmar la carta de despido?</summary>
+        <div class="ans"><p data-i18n-html="fa10">Firmar la carta solo acredita que la has recibido; no significa que estés de acuerdo. Puedes añadir «no conforme» junto a tu firma. Antes de firmar un finiquito o cualquier acuerdo, consúltanos.</p></div>
       </details>
       <details>
         <summary data-i18n="fq5">Ya he firmado el finiquito. ¿Puedo reclamar igualmente?</summary>
         <div class="ans"><p data-i18n-html="fa5">En la mayoría de casos, sí. Firmar el finiquito no significa renunciar a impugnar el despido. Haz el test y, si sale viable, lo revisamos en los 10 minutos de asesoramiento gratuito.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="fq4">Trabajo fuera de Cataluña, ¿podéis llevar mi caso?</summary>
+        <div class="ans"><p data-i18n-html="fa4">Sí, con una condición: el procedimiento obliga a <strong>desplazarse dos veces</strong> (conciliación y juicio). Si la indemnización estimada es <strong>inferior a 2.500 €</strong>, el viaje no compensa y el test te lo indicará. En ese caso te conviene un abogado laboralista de tu provincia.</p></div>
       </details>
     </div>
   </div>
@@ -608,9 +702,12 @@ footer a:hover{color:var(--primary)}
 <section>
   <div class="wrap">
     <div class="finale">
-      <h2 data-i18n="finH">El plazo corre desde el día del despido</h2>
-      <p data-i18n="finP">Veinte días hábiles pasan muy rápido. El test son dos minutos y no te cuesta nada.</p>
-      <div class="cta-row"><a href="#test" class="btn btn-ochre" data-i18n="finCta">Hacer el test de viabilidad</a></div>
+      <h2 data-i18n="finH">El plazo corre desde el día siguiente al despido</h2>
+      <p data-i18n="finP">No esperes a que sea tarde. Consulta tu caso hoy: te explicaremos tus opciones y solo cobraremos si tú cobras.</p>
+      <div class="cta-row">
+        <a href="#contacto" class="btn btn-ochre" data-i18n="finContact">Consulta tu caso</a>
+        <a href="#test" class="btn btn-outline" data-i18n="finCta">Haz el test gratuito</a>
+      </div>
     </div>
   </div>
 </section>
@@ -622,27 +719,38 @@ footer a:hover{color:var(--primary)}
     <ul class="foot-links">
       <li><a href="#test" data-i18n="ft1">Test de viabilidad</a></li>
       <li><a href="#honorarios" data-i18n="ft2">Honorarios</a></li>
+      <li><a href="#contacto" data-i18n="ft6">Contacto</a></li>
+      <li><a href="blog/index.html" data-i18n="ft7">Blog</a></li>
       <li><a href="aviso-legal.html" data-i18n="ft3">Aviso legal</a></li>
       <li><a href="politica-privacidad.html" data-i18n="ft4">Política de privacidad</a></li>
       <li><a href="politica-cookies.html" data-i18n="ft5">Política de cookies</a></li>
+      <li><a href="#" data-cookies data-i18n="ft8">Configurar cookies</a></li>
     </ul>
     <p class="legalid" data-i18n-html="legalid">
       <strong>Datos identificativos del prestador del servicio</strong> — art. 10 de la Ley 34/2002 (LSSICE) y normativa colegial:<br>
-      Estela Martín Urbano · NIF 39723873K · Colegiada nº 2365 del Ilustre Colegio de la Abogacía de Tarragona (ICAT) · C/ Roger de Llúria 118, 4-1, 08037 Barcelona · <a href="mailto:estelamartinabogada@gmail.com">estelamartinabogada@gmail.com</a> · <a href="tel:+34649297929">649 29 79 29</a><br>
+      Estela Martín Urbano · NIF 39723873K · Colegiada nº 2365 del Ilustre Colegio de la Abogacía de Tarragona (ICAT) · C/ Roger de Llúria 118, 4-1, 08037 Barcelona · <a href="mailto:cobratudespidoya@gmail.com">cobratudespidoya@gmail.com</a> · <a href="tel:+34649297929">649 29 79 29</a><br>
       Este sitio ofrece cálculos orientativos que no constituyen asesoramiento jurídico ni generan relación profesional. <strong>El encargo se entenderá aceptado únicamente una vez firmada la hoja de encargo profesional.</strong> © <span class="year">2026</span>.
     </p>
   </div>
 </footer>
 
-<div class="sticky-cta"><a href="#test" class="btn btn-primary btn-block" data-i18n="stickyCta">Test de viabilidad gratuito · 2 min</a></div>
+<div class="sticky-cta">
+  <a class="btn btn-primary wa-link" href="https://wa.me/34649297929" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.4z"/><path d="M9.2 8.2c-.4 3.3 3.3 7 6.6 6.6l.9-1.6-2-1.1-.9.9c-1.1-.5-2.3-1.7-2.8-2.8l.9-.9-1.1-2z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+  <a href="#test" class="btn btn-primary" data-i18n="stickyCta">Test gratuito · 2 min</a>
+</div>
 
+<!-- datos FAQPage -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LegalService","name":"Defensa Laboral — Abogados de despidos en Cataluña","description":"Abogados laboralistas especializados en despidos en Barcelona, Girona, Tarragona y Lleida. Sin provisión de fondos: honorarios del 15% o 20% sobre la indemnización obtenida.","areaServed":[{"@type":"State","name":"Cataluña"},{"@type":"City","name":"Barcelona"},{"@type":"City","name":"Girona"},{"@type":"City","name":"Tarragona"},{"@type":"City","name":"Lleida"}],"availableLanguage":["es","ca","en"],"priceRange":"Cuota litis 15%-20% + IVA","serviceType":["Despido improcedente","Despido objetivo","Despido disciplinario"]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto tiempo tengo para reclamar?","acceptedAnswer":{"@type":"Answer","text":"Con carácter general, 20 días hábiles a contar desde el día siguiente a la fecha de efectos del despido (no cuentan sábados, domingos ni festivos). La presentación de la papeleta de conciliación suspende el plazo. Cada caso tiene particularidades: consúltanos cuanto antes."}},{"@type":"Question","name":"¿Qué pasa si no ganamos el caso?","acceptedAnswer":{"@type":"Answer","text":"No pagas ningún honorario. Trabajamos solo a resultado: cobramos un porcentaje de lo que tú ingresas. Si tú no ingresas nada, nosotros tampoco. Por eso recomendamos hacer el test antes de contactar."}},{"@type":"Question","name":"¿Puedo reclamar sin adelantar dinero?","acceptedAnswer":{"@type":"Answer","text":"Sí. No pedimos provisión de fondos: solo cobramos si tú cobras. El único gasto es el poder notarial, que pagas a la notaría que elijas."}},{"@type":"Question","name":"¿Cuánto cobráis exactamente y cuándo?","acceptedAnswer":{"@type":"Answer","text":"Un 15 % si la indemnización supera los 7.500 € y un 20 % si es de 7.500 € o menos, más el IVA (21 %) o el impuesto que corresponda al facturar. La factura se emite después de que hayas cobrado. El encargo se entiende aceptado únicamente con la hoja de encargo firmada."}},{"@type":"Question","name":"¿Hay algún gasto que sí tenga que pagar yo?","acceptedAnswer":{"@type":"Answer","text":"Solo uno: el poder notarial de representación, que se firma al empezar. Eliges tú la notaría y le pagas directamente. No es un honorario nuestro."}},{"@type":"Question","name":"¿Tengo derecho a indemnización?","acceptedAnswer":{"@type":"Answer","text":"Depende del tipo de despido y de si es procedente, improcedente o nulo. Con el test puedes hacer una primera estimación orientativa."}},{"@type":"Question","name":"¿Qué diferencia hay entre finiquito e indemnización?","acceptedAnswer":{"@type":"Answer","text":"El finiquito liquida lo que ya te deben (salario pendiente, vacaciones no disfrutadas, pagas extra). La indemnización compensa la pérdida del empleo. Son conceptos distintos."}},{"@type":"Question","name":"¿Tengo que firmar la carta de despido?","acceptedAnswer":{"@type":"Answer","text":"Firmar la carta solo acredita que la has recibido; no significa que estés de acuerdo. Puedes añadir «no conforme» junto a tu firma. Antes de firmar un finiquito o cualquier acuerdo, consúltanos."}},{"@type":"Question","name":"Ya he firmado el finiquito. ¿Puedo reclamar igualmente?","acceptedAnswer":{"@type":"Answer","text":"En la mayoría de casos, sí. Firmar el finiquito no significa renunciar a impugnar el despido. Haz el test y, si sale viable, lo revisamos en los 10 minutos de asesoramiento gratuito."}},{"@type":"Question","name":"Trabajo fuera de Cataluña, ¿podéis llevar mi caso?","acceptedAnswer":{"@type":"Answer","text":"Sí, con una condición: el procedimiento obliga a desplazarse dos veces (conciliación y juicio). Si la indemnización estimada es inferior a 2.500 €, el viaje no compensa y el test te lo indicará. En ese caso te conviene un abogado laboralista de tu provincia."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LegalService","name":"Cobra tu despido ya","slogan":"Solo cobramos si tú cobras","url":"https://cobratudespidoya.es/","logo":"https://cobratudespidoya.es/img/icon-512.png","image":"https://cobratudespidoya.es/img/og-image-1200x630.png","email":"cobratudespidoya@gmail.com","telephone":"+34649297929","address":{"@type":"PostalAddress","streetAddress":"C/ Roger de Llúria 118, 4-1","postalCode":"08037","addressLocality":"Barcelona","addressRegion":"Barcelona","addressCountry":"ES"},"founder":{"@type":"Person","name":"Estela Martín Urbano","jobTitle":"Abogada laboralista, directora del despacho"},"description":"Abogados laboralistas especializados en despidos en Barcelona, Girona, Tarragona y Lleida. Sin provisión de fondos: honorarios del 15% o 20% sobre la indemnización obtenida.","areaServed":[{"@type":"State","name":"Cataluña"},{"@type":"City","name":"Barcelona"},{"@type":"City","name":"Girona"},{"@type":"City","name":"Tarragona"},{"@type":"City","name":"Lleida"}],"availableLanguage":["es","ca","en"],"priceRange":"Cuota litis 15%-20% + IVA","serviceType":["Despido improcedente","Despido objetivo","Despido disciplinario"]}
 </script>
 
 <script>
 /* ══════════════════ Constantes ajustables ══════════════════ */
-const EMAIL = "estelamartinabogada@gmail.com";   // destino del correo cuando el test sale viable
+const EMAIL = "cobratudespidoya@gmail.com";   // destino de los correos (test viable y contacto directo)
+const WHATSAPP = "34649297929";               // número de WhatsApp, con prefijo 34 y sin espacios
 const MARGEN_PLAZO = 2;                          // días de margen por festivos antes de dar el plazo por vencido
 const IVA = 0.21;
 const CUTOFF = new Date(2012,1,12);              // 12 de febrero de 2012 · DT 11ª ET
@@ -651,22 +759,29 @@ const CUTOFF = new Date(2012,1,12);              // 12 de febrero de 2012 · DT 
 const I18N = {
 ca:{
 skip:"Anar al test",
-topbar:"⏳ Només tens 20 dies hàbils des de l'acomiadament per reclamar.",
-topbarLink:"<b>Fes el test ara →</b>",
-brand:"Defensa Laboral", brandSub:"Acomiadaments · Catalunya",
-navTest:"Test", navFees:"Honoraris", navFaq:"Preguntes", navCta:"Test gratuït",
-heroEyebrow:"Advocats d'acomiadaments · Tota Catalunya",
-heroH1:"T'han acomiadat. Ho reclamem i tu <em>no avances ni un euro</em>.",
-heroLede:"Fes el test gratuït: en dos minuts sabràs si el teu cas és viable. Si ho és, et contactem i tens <strong>10 minuts d'assessorament gratuït</strong>. I si tu no cobres, nosaltres no cobrem.",
-heroCta:"Fer el test gratuït · 2 min",
-chip1:"✓ Sense provisió de fons", chip2:"✓ 10 min d'assessorament gratis", chip3:"✓ T'atenem en castellà, català i anglès",
-altHero:"Advocada de l'equip amb maletí a l'entrada del jutjat",
-heroBadge:"No cobrem si tu no cobres<span>Honoraris només a resultat</span>",
+topbar:"⏱ <b>Tens 20 dies hàbils per reclamar un acomiadament.</b> No esperis a consultar el teu cas.",
+topbarLink:"<b>Consulta el teu cas →</b>",
+brand:"Cobra tu despido ya", brandSub:"Advocats d'acomiadaments · Barcelona i Catalunya",
+navHow:"Com funciona", navTest:"Test gratuït", navFees:"Honoraris", navFaq:"Preguntes", navCta:"Consulta el teu cas",
+heroEyebrow:"Advocats especialistes en acomiadaments · Barcelona i Catalunya",
+heroH1:"T'han acomiadat? Reclamem el que et correspon. <em>Només cobrem si tu cobres.</em>",
+heroLede:"Estudiem el teu cas i t'expliquem les teves opcions amb claredat. Sense provisió de fons i sense pagar honoraris si no obtens resultat.", heroContact:"Consulta el teu cas ara", heroNote:"El termini per impugnar un acomiadament és de 20 dies hàbils. Com més aviat ens consultis, més opcions tindràs.",
+heroCta:"Fes el test gratuït · 2 min",
+chip1:"✓ Sense provisió de fons", chip2:"✓ 10 minuts d'assessorament inicial gratuït", chip3:"✓ Atenció en castellà, català i anglès",
+altHero:"Advocada experta en dret laboral, amb maletí a l'entrada del jutjat",
+heroBadge:"Només cobrem si tu cobres<span>Honoraris només a resultat</span>",
 howEyebrow:"Com funciona", howH:"Tres passos senzills",
-s1h:"Fas el test", s1p:"Set preguntes, gratis i sense donar les teves dades. Et diu al moment si el teu cas és viable.",
-s2h:"Si és viable, ens escrius", s2p:"El mateix test et prepara el correu amb les teves respostes. Només hi afegeixes el nom i el telèfon.",
-s3h:"Et contactem nosaltres", s3p:"10 minuts d'assessorament gratuït. Si tirem endavant, reclamem en conciliació i, si cal, al jutjat.",
-altTeam:"Membres de l'equip d'advocats, al despatx i a la sortida del jutjat",
+whyH:"Per què Cobra tu despido ya",
+why1h:"Només acomiadaments. Només treballadors.", why1p:"Ens dediquem al dret laboral des del costat del treballador. No assessorem empreses en acomiadaments.",
+why2h:"El temps compta.", why2p:"Tens 20 dies hàbils, comptats des de l'endemà de l'acomiadament, per reclamar. Et responem amb rapidesa perquè no perdis opcions.",
+why3h:"Només cobrem si tu cobres.", why3p:"Sense provisió de fons. Els nostres honoraris són un percentatge del que aconsegueixis. Si no obtens res, no pagues honoraris.",
+s1h:"Explica'ns el teu cas", s1p:"Fes el test (2 minuts) o escriu-nos directament.",
+s2h:"L'estudiem", s2p:"T'expliquem si és viable i quant podries reclamar, amb 10 minuts d'assessorament gratuït.",
+s3h:"El reclamem", s3p:"Si decideixes continuar, signes el full d'encàrrec i ens n'ocupem de tot. Només cobrem si tu cobres.",
+ctH:"Consulta el teu cas sense compromís", ctP:"Si prefereixes no fer el test, escriu-nos per WhatsApp o per correu. Et responem al més aviat possible.", ctMail:"Correu",
+ctAlt:"O escriu-nos a <a href=\"mailto:cobratudespidoya@gmail.com\">cobratudespidoya@gmail.com</a>",
+ctNote:"En escriure'ns acceptes que tractem les teves dades únicament per respondre la teva consulta. <a href=\"politica-privacidad.html\">Política de privacitat</a>.",
+altTeam:"Advocats experts en dret laboral, al despatx i a la sortida del jutjat",
 testEyebrow:"Test de viabilitat · gratuït i anònim", testH:"Val la pena reclamar el teu acomiadament?",
 testLede:"Contesta set preguntes i al moment sabràs si el teu cas és viable. Si ho és, ens podràs escriure des del mateix resultat.",
 q1l:"Pregunta 1 de 7", q1t:"On era el teu centre de treball?",
@@ -682,55 +797,73 @@ q6l:"Pregunta 6 de 7", q6t:"Quin era el teu salari brut mensual?", q6a:"Brut al 
 q7l:"Pregunta 7 de 7", q7t:"Es donava alguna d'aquestes situacions quan et van acomiadar?",
 q7a:"Embaràs, permís de maternitat/paternitat o lactància", q7b:"Baixa mèdica o malaltia", q7c:"Havia reclamat salaris, hores extra o denunciat alguna cosa", q7d:"Representant dels treballadors o delegat sindical", q7e:"Reducció de jornada, conciliació o adaptació horària", q7f:"Cap d'aquestes",
 qBack:"Enrere", qNext:"Següent",
-feeEyebrow:"Honoraris", feeH:"No cobrem si tu no cobres",
-feeLede:"Cobrem un percentatge del que efectivament ingressis. Sense provisió de fons, sense quotes i sense despeses d'obertura. Si el cas es perd, no ens deus res.",
-z1:"de provisió de fons", z2:"si perdem el cas", z3:"d'assessorament inicial gratuït",
+feeEyebrow:"Honoraris", feeH:"Només cobrem si tu cobres",
+feeLede:"Sabem que acabes de perdre la feina. Per això no et demanem diners per avançat: els nostres honoraris depenen del resultat.",
+z1:"de provisió de fons", z2:"d'honoraris si no obtens resultat", z3:"d'assessorament inicial gratuït",
 fee1h:"Si la indemnització supera 7.500 €", fee1e:"Exemple: indemnització de <b>20.000 €</b><br>15 % → <b>3.000 €</b> + IVA → <b>3.630 €</b>",
 fee2h:"Si la indemnització és de 7.500 € o menys", fee2e:"Exemple: indemnització de <b>5.000 €</b><br>20 % → <b>1.000 €</b> + IVA → <b>1.210 €</b>",
-feeNote:"Als honoraris s'hi suma l'<strong>IVA (21 %)</strong> o l'impost que correspongui en facturar. La factura s'emet <strong>després</strong> que hagis cobrat. <strong>L'encàrrec s'entén acceptat únicament amb el full d'encàrrec signat.</strong>",
-fogH:"L'única despesa que et pot tocar",
-fogP:"Si l'empresa és insolvent i cal acudir al FOGASA, la llei exigeix un poder notarial de representació. Costa entre 60 i 75 € i el pagues directament a la notaria. T'avisem abans.",
-altAbout:"Quatre membres de l'equip d'advocats",
+feeNote:"<strong>Transparència total.</strong> Als honoraris s'hi suma l'<strong>IVA (21 %)</strong> o l'impost que correspongui en facturar. La factura s'emet només <strong>després</strong> que hagis cobrat. <strong>L'encàrrec s'entén acceptat únicament amb el full d'encàrrec signat</strong>, on figuren totes les condicions.",
+fogH:"L'única despesa que tindràs",
+fogP:"En començar, signes davant notari un poder de representació perquè puguem actuar en nom teu. Tries tu la notaria i li pagues directament. No és un honorari nostre.",
+altAbout:"Advocats experts en dret laboral del despatx",
 aboutEyebrow:"Qui som", aboutH:"Només dret laboral. Només del costat del treballador.",
 aboutLede:"Som un equip d'advocats dedicat a acomiadaments. No defensem empreses, així que mai no hi ha conflicte d'interessos amb tu.",
 ab1:"Barcelona, Girona, Tarragona i Lleida", ab2:"Assessorament per telèfon o videotrucada: no cal que et desplacis", ab3:"T'expliquem el teu cas sense argot. T'atenem en castellà, català i anglès",
+aboutBio:"<strong>Estela Martín Urbano, directora del despatx.</strong> Advocada laboralista, col·legiada a l'ICAT i amb despatx a Barcelona. Degana emèrita de l'Il·lustre Col·legi de l'Advocacia de Tarragona. Màster en Dret Laboral i de la Seguretat Social. Professora de Seguretat Social i Prevenció de Riscos Laborals a la Universitat Pompeu Fabra de Barcelona. Més de 16 anys d'experiència en dret laboral i de la Seguretat Social.",
 faqEyebrow:"Preguntes freqüents", faqH:"El que tothom ens pregunta",
 fq1:"Què passa si no guanyem el cas?",
-fa1:"No pagues <strong>cap honorari</strong>. Treballem només a resultat: cobrem un percentatge del que tu ingresses. Si tu no ingresses res, nosaltres tampoc. Per això fem el test abans d'acceptar un cas.",
+fa1:"No pagues <strong>cap honorari</strong>. Treballem només a resultat: cobrem un percentatge del que tu ingresses. Si tu no ingresses res, nosaltres tampoc. Per això recomanem fer el test abans de contactar.",
 fq2:"Quant cobreu exactament i quan?",
 fa2:"Un <strong>15 %</strong> si la indemnització supera els 7.500 € i un <strong>20 %</strong> si és de 7.500 € o menys, més l'<strong>IVA (21 %)</strong> o l'impost que correspongui en facturar. La factura s'emet <strong>després</strong> que hagis cobrat. <strong>L'encàrrec s'entén acceptat únicament amb el full d'encàrrec signat.</strong>",
 fq3:"Hi ha alguna despesa que sí que hagi de pagar jo?",
-fa3:"Només una, i només si cal acudir al <strong>FOGASA</strong> perquè l'empresa és insolvent: un <strong>poder notarial de representació</strong>, de <strong>60 a 75 €</strong>, que pagues directament a la notaria. No és un honorari nostre.",
+fa3:"Només una: el <strong>poder notarial de representació</strong>, que se signa en començar. Tries tu la notaria i li pagues directament. No és un honorari nostre.",
 fq4:"Treballo fora de Catalunya, podeu portar el meu cas?",
 fa4:"Sí, amb una condició: el procediment obliga a <strong>desplaçar-se dues vegades</strong> (conciliació i judici). Si la indemnització estimada és <strong>inferior a 2.500 €</strong>, el viatge no compensa i el test t'ho indicarà. En aquest cas et convé un advocat laboralista de la teva província.",
 fq5:"Ja he signat la quitança. Puc reclamar igualment?",
 fa5:"En la majoria de casos, sí. Signar la quitança no vol dir renunciar a impugnar l'acomiadament. Fes el test i, si surt viable, ho revisem en els 10 minuts d'assessorament gratuït.",
-finH:"El termini corre des del dia de l'acomiadament",
-finP:"Vint dies hàbils passen molt de pressa. El test són dos minuts i no et costa res.",
-finCta:"Fer el test de viabilitat",
-ft1:"Test de viabilitat", ft2:"Honoraris", ft3:"Avís legal", ft4:"Política de privacitat", ft5:"Política de galetes",
-legalid:"<strong>Dades identificatives del prestador del servei</strong> — art. 10 de la Llei 34/2002 (LSSICE) i normativa col·legial:<br>Estela Martín Urbano · NIF 39723873K · Col·legiada núm. 2365 de l'Il·lustre Col·legi de l'Advocacia de Tarragona (ICAT) · C/ Roger de Llúria 118, 4-1, 08037 Barcelona · <a href=\"mailto:estelamartinabogada@gmail.com\">estelamartinabogada@gmail.com</a> · <a href=\"tel:+34649297929\">649 29 79 29</a><br>Aquest lloc ofereix càlculs orientatius que no constitueixen assessorament jurídic ni generen relació professional. <strong>L'encàrrec s'entendrà acceptat únicament un cop signat el full d'encàrrec professional.</strong> © <span class=\"year\">2026</span>.",
-stickyCta:"Test de viabilitat gratuït · 2 min"
+fq6:"Quant temps tinc per reclamar?",
+fa6:"Amb caràcter general, <strong>20 dies hàbils</strong> a comptar des de l'endemà de la data d'efectes de l'acomiadament (no compten els dissabtes, diumenges ni festius). La presentació de la papereta de conciliació suspèn el termini. Cada cas té particularitats: consulta'ns com més aviat millor.",
+fq7:"Puc reclamar sense avançar diners?",
+fa7:"Sí. No demanem provisió de fons: <strong>només cobrem si tu cobres</strong>. L'única despesa és el poder notarial, que pagues a la notaria que triïs.",
+fq8:"Tinc dret a indemnització?",
+fa8:"Depèn del tipus d'acomiadament i de si és procedent, improcedent o nul. Amb el <a href=\"#test\">test</a> pots fer una primera estimació orientativa.",
+fq9:"Quina diferència hi ha entre quitança i indemnització?",
+fa9:"La <strong>quitança</strong> liquida el que ja et deuen (salari pendent, vacances no gaudides, pagues extres). La <strong>indemnització</strong> compensa la pèrdua de la feina. Són conceptes diferents.",
+fq10:"He de signar la carta d'acomiadament?",
+fa10:"Signar la carta només acredita que l'has rebuda; no vol dir que hi estiguis d'acord. Pots afegir «no conforme» al costat de la signatura. Abans de signar una quitança o qualsevol acord, consulta'ns.",
+finH:"El termini corre des de l'endemà de l'acomiadament",
+finP:"No esperis que sigui massa tard. Consulta el teu cas avui: t'explicarem les teves opcions i només cobrarem si tu cobres.", finContact:"Consulta el teu cas",
+finCta:"Fes el test gratuït",
+ft1:"Test de viabilitat", ft2:"Honoraris", ft3:"Avís legal", ft4:"Política de privacitat", ft5:"Política de galetes", ft6:"Contacte", ft8:"Configurar galetes",
+legalid:"<strong>Dades identificatives del prestador del servei</strong> — art. 10 de la Llei 34/2002 (LSSICE) i normativa col·legial:<br>Estela Martín Urbano · NIF 39723873K · Col·legiada núm. 2365 de l'Il·lustre Col·legi de l'Advocacia de Tarragona (ICAT) · C/ Roger de Llúria 118, 4-1, 08037 Barcelona · <a href=\"mailto:cobratudespidoya@gmail.com\">cobratudespidoya@gmail.com</a> · <a href=\"tel:+34649297929\">649 29 79 29</a><br>Aquest lloc ofereix càlculs orientatius que no constitueixen assessorament jurídic ni generen relació professional. <strong>L'encàrrec s'entendrà acceptat únicament un cop signat el full d'encàrrec professional.</strong> © <span class=\"year\">2026</span>.",
+stickyCta:"Test gratuït · 2 min"
 },
 /* ══════════════════ Inglés ══════════════════ */
 en:{
 skip:"Go to the test",
-topbar:"⏳ You only have 20 working days from your dismissal to make a claim.",
-topbarLink:"<b>Take the test now →</b>",
-brand:"Defensa Laboral", brandSub:"Dismissals · Catalonia",
-navTest:"Test", navFees:"Fees", navFaq:"Questions", navCta:"Free test",
-heroEyebrow:"Dismissal lawyers · All of Catalonia",
-heroH1:"You've been dismissed. We make the claim and you <em>don't pay a single euro upfront</em>.",
-heroLede:"Take the free test: in two minutes you'll know if your case is viable. If it is, we contact you and you get <strong>10 minutes of free advice</strong>. And if you don't get paid, we don't get paid.",
+topbar:"⏱ <b>You have 20 working days to challenge a dismissal.</b> Don't put off asking about your case.",
+topbarLink:"<b>Ask about your case →</b>",
+brand:"Cobra tu despido ya", brandSub:"Dismissal lawyers · Barcelona and Catalonia",
+navHow:"How it works", navTest:"Free test", navFees:"Fees", navFaq:"Questions", navCta:"Ask about your case",
+heroEyebrow:"Lawyers specialising in dismissals · Barcelona and Catalonia",
+heroH1:"Been dismissed? We claim what you're owed. <em>We only get paid if you get paid.</em>",
+heroLede:"We study your case and explain your options clearly. No upfront payment, and no fees if you don't get a result.", heroContact:"Ask about your case now", heroNote:"The deadline to challenge a dismissal is 20 working days. The sooner you contact us, the more options you'll have.",
 heroCta:"Take the free test · 2 min",
-chip1:"✓ No upfront payment", chip2:"✓ 10 min of free advice", chip3:"✓ We assist you in Spanish, Catalan and English",
-altHero:"Lawyer from our team with a briefcase at the entrance to the court",
-heroBadge:"No win, no fee<span>Fees only if you get paid</span>",
+chip1:"✓ No upfront payment", chip2:"✓ 10 minutes of free initial advice", chip3:"✓ Help in Spanish, Catalan and English",
+altHero:"Employment law specialist with a briefcase at the entrance to the court",
+heroBadge:"We only get paid if you get paid<span>Fees only on results</span>",
 howEyebrow:"How it works", howH:"Three simple steps",
-s1h:"You take the test", s1p:"Seven questions, free and without giving your details. It tells you right away whether your case is viable.",
-s2h:"If it's viable, you email us", s2p:"The test prepares the email with your answers. You only add your name and phone number.",
-s3h:"We contact you", s3p:"10 minutes of free advice. If we go ahead, we claim at the conciliation hearing and, if needed, in court.",
-altTeam:"Members of our legal team, at the office and leaving the court",
+whyH:"Why Cobra tu despido ya",
+why1h:"Only dismissals. Only workers.", why1p:"We practise employment law on the worker's side. We don't advise companies on dismissals.",
+why2h:"Time matters.", why2p:"You have 20 working days, counted from the day after your dismissal, to make a claim. We reply quickly so you don't lose options.",
+why3h:"We only get paid if you get paid.", why3p:"No upfront payment. Our fees are a percentage of what you obtain. If you get nothing, you pay no fees.",
+s1h:"Tell us about your case", s1p:"Take the test (2 minutes) or write to us directly.",
+s2h:"We study it", s2p:"We tell you whether it's viable and how much you could claim, with 10 minutes of free advice.",
+s3h:"We make the claim", s3p:"If you decide to go ahead, you sign the engagement letter and we take care of everything. We only get paid if you get paid.",
+ctH:"Ask about your case, no obligation", ctP:"If you'd rather not take the test, write to us on WhatsApp or by email. We'll reply as soon as possible.", ctMail:"Email",
+ctAlt:"Or write to us at <a href=\"mailto:cobratudespidoya@gmail.com\">cobratudespidoya@gmail.com</a>",
+ctNote:"By writing to us you agree that we process your data solely to respond to your enquiry. <a href=\"politica-privacidad.html\">Privacy policy</a>.",
+altTeam:"Employment law specialists, at the office and leaving the court",
 testEyebrow:"Viability test · free and anonymous", testH:"Is it worth challenging your dismissal?",
 testLede:"Answer seven questions and you'll know straight away whether your case is viable. If it is, you can email us directly from the result.",
 q1l:"Question 1 of 7", q1t:"Where was your workplace?",
@@ -746,35 +879,46 @@ q6l:"Question 6 of 7", q6t:"What was your gross monthly salary?", q6a:"Gross per
 q7l:"Question 7 of 7", q7t:"Did any of these situations apply when you were dismissed?",
 q7a:"Pregnancy, maternity/paternity leave or breastfeeding", q7b:"Sick leave or illness", q7c:"I had claimed unpaid wages or overtime, or reported something", q7d:"Workers' representative or trade union delegate", q7e:"Reduced working hours, work-life balance or adapted schedule", q7f:"None of these",
 qBack:"Back", qNext:"Next",
-feeEyebrow:"Fees", feeH:"No win, no fee",
-feeLede:"We charge a percentage of what you actually receive. No upfront payment, no instalments and no opening fees. If the case is lost, you owe us nothing.",
-z1:"upfront payment", z2:"if we lose the case", z3:"of free initial advice",
+feeEyebrow:"Fees", feeH:"We only get paid if you get paid",
+feeLede:"We know you've just lost your job. That's why we don't ask you for money upfront: our fees depend on the result.",
+z1:"upfront payment", z2:"in fees if you don't get a result", z3:"of free initial advice",
 fee1h:"If the compensation is over €7,500", fee1e:"Example: compensation of <b>€20,000</b><br>15 % → <b>€3,000</b> + VAT → <b>€3,630</b>",
 fee2h:"If the compensation is €7,500 or less", fee2e:"Example: compensation of <b>€5,000</b><br>20 % → <b>€1,000</b> + VAT → <b>€1,210</b>",
-feeNote:"<strong>VAT (21 %)</strong>, or whichever tax applies at the time of invoicing, is added to the fees. The invoice is issued <strong>after</strong> you have been paid. <strong>The engagement is only deemed accepted once the engagement letter has been signed.</strong>",
-fogH:"The only cost you might have",
-fogP:"If the company is insolvent and we need to go to FOGASA (the Wage Guarantee Fund), the law requires a notarial power of attorney. It costs between €60 and €75 and you pay it directly to the notary. We'll let you know beforehand.",
-altAbout:"Four members of our legal team",
+feeNote:"<strong>Full transparency.</strong> <strong>VAT (21 %)</strong>, or whichever tax applies at the time of invoicing, is added to the fees. The invoice is only issued <strong>after</strong> you have been paid. <strong>The engagement is only deemed accepted once the engagement letter has been signed</strong>, setting out all the terms.",
+fogH:"The only cost you'll have",
+fogP:"At the start, you sign a power of attorney before a notary so that we can act on your behalf. You choose the notary and pay them directly. It is not a fee of ours.",
+altAbout:"Employment law specialists at our practice",
 aboutEyebrow:"About us", aboutH:"Only employment law. Only on the worker's side.",
 aboutLede:"We are a team of lawyers dedicated to dismissals. We don't represent companies, so there is never a conflict of interest with you.",
 ab1:"Barcelona, Girona, Tarragona and Lleida", ab2:"Advice by phone or video call: you don't need to travel", ab3:"We explain your case without jargon. We assist you in Spanish, Catalan and English",
+aboutBio:"<strong>Estela Martín Urbano, head of the practice.</strong> Employment lawyer, member of the Tarragona Bar Association (ICAT), with offices in Barcelona. Dean Emerita of the Tarragona Bar Association. Master's degree in Employment and Social Security Law. Lecturer in Social Security and Occupational Risk Prevention at Pompeu Fabra University, Barcelona. Over 16 years of experience in employment and Social Security law.",
 faqEyebrow:"Frequently asked questions", faqH:"What everyone asks us",
 fq1:"What happens if we don't win the case?",
-fa1:"You pay <strong>no fees at all</strong>. We only work on results: we charge a percentage of what you receive. If you receive nothing, neither do we. That's why we run the test before taking on a case.",
+fa1:"You pay <strong>no fees at all</strong>. We only work on results: we charge a percentage of what you receive. If you receive nothing, neither do we. That's why we recommend taking the test before contacting us.",
 fq2:"How much do you charge exactly, and when?",
 fa2:"<strong>15 %</strong> if the compensation is over €7,500 and <strong>20 %</strong> if it is €7,500 or less, plus <strong>VAT (21 %)</strong> or whichever tax applies at the time of invoicing. The invoice is issued <strong>after</strong> you have been paid. <strong>The engagement is only deemed accepted once the engagement letter has been signed.</strong>",
 fq3:"Is there any cost I do have to pay?",
-fa3:"Only one, and only if we need to go to <strong>FOGASA</strong> because the company is insolvent: a <strong>notarial power of attorney</strong>, costing <strong>€60 to €75</strong>, which you pay directly to the notary. It is not a fee of ours.",
+fa3:"Only one: the <strong>notarial power of attorney</strong>, signed at the start. You choose the notary and pay them directly. It is not a fee of ours.",
 fq4:"I work outside Catalonia. Can you take my case?",
 fa4:"Yes, on one condition: the procedure requires <strong>travelling twice</strong> (conciliation hearing and trial). If the estimated compensation is <strong>under €2,500</strong>, the travel isn't worth it and the test will tell you so. In that case you're better off with an employment lawyer in your own province.",
 fq5:"I've already signed the settlement (finiquito). Can I still make a claim?",
 fa5:"In most cases, yes. Signing the settlement doesn't mean giving up your right to challenge the dismissal. Take the test and, if it's viable, we'll review it in the 10 minutes of free advice.",
-finH:"The clock starts on the day of the dismissal",
-finP:"Twenty working days go by very quickly. The test takes two minutes and costs you nothing.",
-finCta:"Take the viability test",
-ft1:"Viability test", ft2:"Fees", ft3:"Legal notice", ft4:"Privacy policy", ft5:"Cookie policy",
-legalid:"<strong>Service provider identification</strong> — art. 10 of Spanish Law 34/2002 (LSSICE) and professional regulations:<br>Estela Martín Urbano · Tax ID (NIF) 39723873K · Member no. 2365 of the Tarragona Bar Association (ICAT) · C/ Roger de Llúria 118, 4-1, 08037 Barcelona · <a href=\"mailto:estelamartinabogada@gmail.com\">estelamartinabogada@gmail.com</a> · <a href=\"tel:+34649297929\">649 29 79 29</a><br>This site provides estimates that do not constitute legal advice or create a professional relationship. <strong>The engagement will only be deemed accepted once the professional engagement letter has been signed.</strong> © <span class=\"year\">2026</span>.",
-stickyCta:"Free viability test · 2 min"
+fq6:"How long do I have to make a claim?",
+fa6:"As a general rule, <strong>20 working days</strong> counted from the day after the date the dismissal takes effect (Saturdays, Sundays and public holidays don't count). Filing the conciliation request suspends the deadline. Every case has its own particulars: contact us as soon as possible.",
+fq7:"Can I make a claim without paying anything upfront?",
+fa7:"Yes. We don't ask for any upfront payment: <strong>we only get paid if you get paid</strong>. The only cost is the notarial power of attorney, which you pay to the notary of your choice.",
+fq8:"Am I entitled to compensation?",
+fa8:"It depends on the type of dismissal and on whether it is fair, unfair or void. With the <a href=\"#test\">test</a> you can get a first, indicative estimate.",
+fq9:"What's the difference between the settlement (finiquito) and compensation?",
+fa9:"The <strong>settlement (finiquito)</strong> pays what you are already owed (outstanding salary, untaken holidays, extra payments). <strong>Compensation</strong> makes up for the loss of your job. They are different things.",
+fq10:"Do I have to sign the dismissal letter?",
+fa10:"Signing the letter only shows that you have received it; it doesn't mean you agree. You can write «no conforme» (not in agreement) next to your signature. Before signing a settlement or any agreement, talk to us.",
+finH:"The clock starts the day after your dismissal",
+finP:"Don't leave it until it's too late. Ask about your case today: we'll explain your options and we'll only get paid if you get paid.", finContact:"Ask about your case",
+finCta:"Take the free test",
+ft1:"Viability test", ft2:"Fees", ft3:"Legal notice", ft4:"Privacy policy", ft5:"Cookie policy", ft6:"Contact", ft8:"Cookie settings",
+legalid:"<strong>Service provider identification</strong> — art. 10 of Spanish Law 34/2002 (LSSICE) and professional regulations:<br>Estela Martín Urbano · Tax ID (NIF) 39723873K · Member no. 2365 of the Tarragona Bar Association (ICAT) · C/ Roger de Llúria 118, 4-1, 08037 Barcelona · <a href=\"mailto:cobratudespidoya@gmail.com\">cobratudespidoya@gmail.com</a> · <a href=\"tel:+34649297929\">649 29 79 29</a><br>This site provides estimates that do not constitute legal advice or create a professional relationship. <strong>The engagement will only be deemed accepted once the professional engagement letter has been signed.</strong> © <span class=\"year\">2026</span>.",
+stickyCta:"Free test · 2 min"
 }};
 
 /* ══════════════════ Idioma ══════════════════ */
@@ -797,8 +941,26 @@ function setLang(l){
   try{ localStorage.setItem("lang", l); }catch(e){}
   // El idioma viaja también en la dirección (?lang=xx): al abrir los archivos en local, algunos navegadores no comparten localStorage entre páginas
   document.querySelectorAll('a[href$=".html"],a[href*=".html?"]').forEach(a=>{ a.setAttribute("href", a.getAttribute("href").split("?")[0] + "?lang=" + l); });
+  enlacesContacto();
   show(step);
   if(step>TOTAL) veredicto();
+}
+// Enlaces de WhatsApp y correo del bloque de contacto, con el mensaje ya escrito en el idioma elegido
+function enlacesContacto(){
+  const wa = T("Hola, me han despedido y quiero consultar mi caso.","Hola, m'han acomiadat i vull consultar el meu cas.","Hello, I've been dismissed and I'd like to ask about my case.");
+  document.querySelectorAll(".wa-link").forEach(a=>{ a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(wa); });
+  const asunto = T("Consulta despido","Consulta acomiadament","Dismissal enquiry");
+  const cuerpo = [
+    T("Hola, me han despedido y quiero consultar mi caso.","Hola, m'han acomiadat i vull consultar el meu cas.","Hello, I've been dismissed and I'd like to ask about my case."),
+    "",
+    T("Nombre:","Nom:","Name:"),
+    T("Teléfono:","Telèfon:","Phone:"),
+    T("Fecha del despido:","Data de l'acomiadament:","Dismissal date:"),
+    T("Qué ha pasado (brevemente):","Què ha passat (breument):","What happened (briefly):"),
+    T("¿Cómo nos has conocido? (Google / Instagram / TikTok / YouTube / Recomendación / Otro):","Com ens has conegut? (Google / Instagram / TikTok / YouTube / Recomanació / Altres):","How did you hear about us? (Google / Instagram / TikTok / YouTube / Recommendation / Other):"),
+    ""
+  ].join("\n");
+  $("mailLink").href = `mailto:${EMAIL}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
 }
 document.querySelectorAll(".langsw button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
 
@@ -853,6 +1015,7 @@ let step=1;
 const TOTAL=7;
 function show(n){
   step=n;
+  if(n===2 && !show.iniciado){ show.iniciado=true; window.cdyTrack && cdyTrack("test_inicio"); }
   document.querySelectorAll(".q").forEach(q=>q.classList.toggle("on", +q.dataset.step===n));
   $("prog").style.width = Math.round(Math.min(n,TOTAL)/TOTAL*100)+"%";
   $("qCount").textContent = n>TOTAL ? T("Resultado","Resultat","Result") : `${n} / ${TOTAL}`;
@@ -897,7 +1060,7 @@ $("qNext").addEventListener("click",()=>{
     return;
   }
   $("qMsg").textContent="";
-  if(step===TOTAL){ veredicto(); show(TOTAL+1); }
+  if(step===TOTAL){ veredicto(); show(TOTAL+1); window.cdyTrack && cdyTrack("test_completado", {resultado: document.querySelector("#veredicto .v-ok") ? "viable" : "no_viable"}); }
   else show(step+1);
   if($("test").querySelector(".tool").getBoundingClientRect().top < 0) $("test").querySelector(".tool").scrollIntoView({block:"start"});
 });
@@ -1013,8 +1176,7 @@ function veredicto(){
   setLang(["ca","en"].includes(saved) ? saved : "es");
 })();
 </script>
-<!-- Estadísticas de visitas (GoatCounter, sin cookies) -->
-<script data-goatcounter="https://cobratudespidoya.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<!-- Banner de cookies y Google Analytics (solo con consentimiento) -->
+<script src="cookies.js"></script>
 </body>
 </html>

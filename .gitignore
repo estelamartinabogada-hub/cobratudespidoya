@@ -9,3 +9,11 @@
 !politica-privacidad.html
 !politica-cookies.html
 !foto-*.jpg
+!favicon.ico
+!img/
+!img/*
+!sitemap.xml
+!robots.txt
+!blog/
+!blog/**
+!cookies.js
