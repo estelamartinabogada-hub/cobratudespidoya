@@ -51,7 +51,13 @@
     try{ localStorage.setItem(KEY, v); }catch(e){}
     hide();
     if(v === "si") loadGA();
-    else if(before === "si"){ clearGA(); location.reload(); }
+    else if(before === "si"){
+      // Primero se le quita el permiso a Analytics para que no vuelva a escribir sus cookies
+      window["ga-disable-" + GA_ID] = true;
+      gtag("consent", "update", { analytics_storage: "denied" });
+      clearGA();
+      location.reload();
+    }
   }
 
   // ── Banner ──
@@ -60,6 +66,7 @@
       background:var(--surface,#fff); color:var(--ink,#25323F); border:1.5px solid var(--line,#DCE4EE); border-radius:12px;
       box-shadow:0 12px 40px -12px rgba(0,0,0,.35); padding:16px 18px; display:flex; gap:14px 18px; align-items:center; flex-wrap:wrap;
       font-family:"Source Serif 4",Georgia,serif; font-size:.92rem; line-height:1.5}
+  .ck[hidden]{display:none}
   .ck p{margin:0; flex:1 1 320px}
   .ck a{color:var(--primary,#3F6FA3)}
   .ck .ck-b{display:flex; gap:10px; flex:0 0 auto}
@@ -101,7 +108,8 @@
   });
 
   if(choice === "si") loadGA();
-  else if(choice !== "no"){
+  else if(choice === "no") clearGA();   // por si quedó algún resto de una aceptación anterior
+  else {
     if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", show);
     else show();
   }
