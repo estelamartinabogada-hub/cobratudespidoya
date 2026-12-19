@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Abogado despidos Barcelona | Solo cobramos si tú cobras | Cobra tu despido ya</title>
 <meta name="description" content="Abogados especialistas en despidos en Barcelona y Cataluña. Sin provisión de fondos: solo cobramos si tú cobras. Test gratuito en 2 minutos. Tienes 20 días hábiles para reclamar.">
 <meta name="robots" content="index, follow">
@@ -168,9 +169,6 @@ header.nav{position:sticky; top:0; z-index:50; background:color-mix(in srgb,var(
 
 /* --- Portada --- */
 .hero{position:relative; overflow:hidden; padding-block:clamp(36px,6vw,72px)}
-.euros{position:absolute; inset:0; color:var(--primary); opacity:.06; pointer-events:none}
-:root[data-theme="dark"] .euros{opacity:.09}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .euros{opacity:.09}}
 .hero .wrap{position:relative}
 .hero-grid{display:grid; grid-template-columns:1.25fr .75fr; gap:clamp(28px,5vw,64px); align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
@@ -411,13 +409,6 @@ footer a:hover{color:var(--primary)}
 
 <!-- ══ PORTADA ══ -->
 <div class="hero">
-  <svg class="euros" aria-hidden="true" width="100%" height="100%">
-    <defs><pattern id="eur" width="104" height="104" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
-      <text x="26" y="42" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="currentColor">€</text>
-      <text x="78" y="94" font-family="Archivo, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="currentColor">€</text>
-    </pattern></defs>
-    <rect width="100%" height="100%" fill="url(#eur)"/>
-  </svg>
   <div class="wrap"><div class="hero-grid">
     <div>
       <span class="eyebrow" data-i18n="heroEyebrow">Abogados especialistas en despidos · Barcelona y Cataluña</span>
